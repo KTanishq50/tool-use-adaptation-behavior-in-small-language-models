@@ -1,0 +1,42 @@
+{
+  "trainer_metrics": {
+    "file": "trainer_metrics.jsonl",
+    "records_before": 119,
+    "records_after": 118,
+    "duplicate_records_removed": 1,
+    "duplicate_steps": [
+      2275
+    ],
+    "policy": "Keep last occurrence in original JSONL file order"
+  },
+  "step_gradients": {
+    "file": "step_gradients.jsonl",
+    "records_before": 119,
+    "records_after": 118,
+    "duplicate_records_removed": 1,
+    "duplicate_steps": [
+      2275
+    ],
+    "policy": "Keep last occurrence in original JSONL file order"
+  },
+  "eval_diagnostics": {
+    "file": "eval_diagnostics.jsonl",
+    "records_before": 13,
+    "records_after": 12,
+    "duplicate_records_removed": 1,
+    "duplicate_steps": [
+      2969
+    ],
+    "policy": "Keep last occurrence in original JSONL file order"
+  },
+  "sample_generations": {
+    "file": "sample_generations.jsonl",
+    "records_before": 13,
+    "records_after": 12,
+    "duplicate_records_removed": 1,
+    "duplicate_steps": [
+      2969
+    ],
+    "policy": "Keep last occurrence in original JSONL file order"
+  }
+}

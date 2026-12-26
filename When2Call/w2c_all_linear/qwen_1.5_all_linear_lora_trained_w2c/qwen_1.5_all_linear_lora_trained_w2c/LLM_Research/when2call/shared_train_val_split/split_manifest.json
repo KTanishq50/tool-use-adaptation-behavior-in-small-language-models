@@ -1,0 +1,16 @@
+{
+  "current_source_candidate": "hf://nvidia/When2Call",
+  "dataset_config": "train_sft",
+  "actual_loaded_split_source": "newly_created:/kaggle/working/LLM_Research/when2call/shared_train_val_split",
+  "original_split_source": "hf://nvidia/When2Call (config=train_sft)",
+  "original_split_seed": 42,
+  "original_val_split_ratio": 0.05,
+  "current_run_seed": 42,
+  "current_run_val_split_ratio": 0.05,
+  "baseline_fingerprint_checked_against": null,
+  "raw_train_rows": 14250,
+  "raw_val_rows": 750,
+  "train_split_fingerprint": "10ddf46dce3384094adfd0299374c09f12099a22f1491f8ee2110cd781d0db4a",
+  "val_split_fingerprint": "506f3d9e8c4664e884c4da0b28ad227350835a2f6b28189cb45c97ccff7bceb4",
+  "combined_split_fingerprint": "0e4178bb71cff214d8301f093cc6180b2420f4a1c0a761b09488ee78a6577a5b"
+}

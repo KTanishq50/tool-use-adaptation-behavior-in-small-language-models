@@ -1,0 +1,211 @@
+{
+  "experiment": "exp5_when2call_all_linear_dpo",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dpo_beta": 0.1,
+  "learning_rate": 5e-05,
+  "scheduler": "cosine",
+  "effective_batch_size": 16,
+  "trainable_params": 18464768,
+  "total_params": 1580643840,
+  "trainable_pct": 1.1682,
+  "gradient_timing_state": "timing_unverified",
+  "training_records": 21,
+  "evaluation_records": 3,
+  "training_statistics": {
+    "loss": {
+      "first": 0.48318794250488284,
+      "last": 0.015517675876617431,
+      "minimum": 0.015517675876617431,
+      "maximum": 0.48318794250488284
+    },
+    "grad_norm": {
+      "first": 1.5473475456237793,
+      "last": 0.016074450686573982,
+      "minimum": 0.004288374911993742,
+      "maximum": 11.971623420715332
+    },
+    "learning_rate": {
+      "first": 4.4444444444444447e-05,
+      "last": 3.9019413611907086e-08,
+      "minimum": 3.9019413611907086e-08,
+      "maximum": 4.976714865090827e-05
+    },
+    "entropy": {
+      "first": 0.4348189768195152,
+      "last": 0.20551395496353508,
+      "minimum": 0.1856765691190958,
+      "maximum": 0.4348189768195152
+    },
+    "mean_token_accuracy": {
+      "first": 0.8754182589054108,
+      "last": 0.8389969962835312,
+      "minimum": 0.8272255498170853,
+      "maximum": 0.8754182589054108
+    },
+    "rewards/chosen": {
+      "first": 0.038891306253499354,
+      "last": -2.634575843811035,
+      "minimum": -3.176348869204521,
+      "maximum": 0.038891306253499354
+    },
+    "rewards/rejected": {
+      "first": -0.6265643917786656,
+      "last": -14.651864624023437,
+      "minimum": -16.154694337844848,
+      "maximum": -0.6265643917786656
+    },
+    "rewards/margins": {
+      "first": 0.665455701178289,
+      "last": 12.017288751602173,
+      "minimum": 0.665455701178289,
+      "maximum": 12.978345415592194
+    },
+    "rewards/accuracies": {
+      "first": 0.825,
+      "last": 0.9925,
+      "minimum": 0.825,
+      "maximum": 0.995
+    },
+    "logps/chosen": {
+      "first": -23.87402344584465,
+      "last": -52.353211464881895,
+      "minimum": -57.712516384124754,
+      "maximum": -23.87402344584465
+    },
+    "logps/rejected": {
+      "first": -62.000345511436464,
+      "last": -197.55750694274903,
+      "minimum": -211.36436767578124,
+      "maximum": -62.000345511436464
+    },
+    "logits/chosen": {
+      "first": -2.2802154786987376,
+      "last": -3.443756912323372,
+      "minimum": -3.469787069145645,
+      "maximum": -2.2802154786987376
+    },
+    "logits/rejected": {
+      "first": -1.3105164550064254,
+      "last": -3.011884405376789,
+      "minimum": -3.056865048138141,
+      "maximum": -1.3105164550064254
+    },
+    "peak_vram_gb": {
+      "first": 4.723,
+      "last": 5.336,
+      "minimum": 4.723,
+      "maximum": 5.336
+    }
+  },
+  "evaluation_statistics": {
+    "eval_loss": {
+      "first": 0.057188402861356735,
+      "last": 0.04160213842988014,
+      "minimum": 0.04160213842988014,
+      "maximum": 0.057188402861356735
+    },
+    "eval_ppl": {
+      "first": 1.0589,
+      "last": 1.0425,
+      "minimum": 1.0425,
+      "maximum": 1.0589
+    }
+  },
+  "reward_margin_math_audit": {
+    "max_absolute_error": 1.0356307100778395e-07,
+    "mean_absolute_error": 3.279089790174185e-08
+  },
+  "step_audit": {
+    "trainer": {
+      "file": "trainer_metrics",
+      "records_before": 21,
+      "records_after": 21,
+      "duplicate_steps": 0,
+      "minimum_step": 25,
+      "maximum_step": 525
+    },
+    "gradients": {
+      "file": "step_gradients",
+      "records_before": 21,
+      "records_after": 21,
+      "duplicate_steps": 0,
+      "minimum_step": 25,
+      "maximum_step": 525
+    },
+    "eval": {
+      "file": "eval_diagnostics",
+      "records_before": 3,
+      "records_after": 3,
+      "duplicate_steps": 0,
+      "minimum_step": 250,
+      "maximum_step": 533
+    },
+    "generations": {
+      "file": "sample_generations",
+      "records_before": 3,
+      "records_after": 3,
+      "duplicate_steps": 0,
+      "minimum_step": 250,
+      "maximum_step": 533
+    }
+  },
+  "gradient_log_consistency": {
+    "merge_status_counts": {
+      "both": 21,
+      "left_only": 0,
+      "right_only": 0
+    },
+    "columns": {
+      "timing_unverified_q_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_k_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_v_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_o_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_gate_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_up_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_down_proj_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_lora_A_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_lora_B_mean_tensor_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_grad_l2": {
+        "matched_records": 20,
+        "max_absolute_difference": 0.0
+      },
+      "timing_unverified_above_max_norm_pct": {
+        "matched_records": 21,
+        "max_absolute_difference": 0.0
+      }
+    }
+  },
+  "generation_probe_count": 3,
+  "best_eval_loss_from_run_summary": 0.04160213842988014,
+  "best_eval_ppl_from_run_summary": 1.0425,
+  "final_global_step": 533,
+  "peak_vram_from_run_summary": 5.336,
+  "total_train_runtime_sec": 12216.67
+}

@@ -1,0 +1,4 @@
+step,epoch,probe_note,hit_eos,probe_first_call_json_valid,sample_generation
+250,0.4696,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To provide you with the quote text, I'll need the ID of the quote. Could you please provide me with the is_id?<|im_end|>"
+500,0.9392,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To provide you with the quote text, I'll need the ID of the quote. Could you please provide me with the is_id?<|im_end|>"
+533,1.0,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To provide you with the quote text, I'll need the ID of the quote. Could you please provide me with the is_id?<|im_end|>"

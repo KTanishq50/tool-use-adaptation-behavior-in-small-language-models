@@ -1,0 +1,171 @@
+{
+  "raw_type_counts": {
+    "str": 20430,
+    "int": 11167,
+    "float": 3746,
+    "List[int]": 968,
+    "List[float]": 830,
+    "bool": 803,
+    "list": 208,
+    "List[List[int]]": 169,
+    "List[str]": 159,
+    "Tuple[float, float]": 158,
+    "List": 150,
+    "List[Union[int, float]]": 135,
+    "Union[int, float]": 135,
+    "Dict": 102,
+    "List[List[float]]": 74,
+    "set": 64,
+    "Callable[[float], float]": 63,
+    "List[Tuple[float, float]]": 46,
+    "List[List[str]]": 32,
+    "List[Tuple[int, int]]": 24,
+    "Tuple[int, int]": 24,
+    "str, default 'London'": 2
+  },
+  "mapped_schema_counts": {
+    "string": 20430,
+    "integer": 11167,
+    "number": 3746,
+    "list_array": 2437,
+    "boolean": 803,
+    "bare_list_array": 358,
+    "tuple_array": 182,
+    "union_anyOf": 135,
+    "object": 102,
+    "bare_set_array": 64
+  },
+  "flag_counts": {
+    "default_implies_optional": 15395,
+    "bare_collection_array": 422,
+    "schema_rejected_row": 65
+  },
+  "sample_flagged_cases": {
+    "default_implies_optional": [
+      {
+        "tool": "get_breed_information",
+        "param": "breed"
+      },
+      {
+        "tool": "country_region_cities",
+        "param": "countryid"
+      },
+      {
+        "tool": "country_region_cities",
+        "param": "regioncode"
+      },
+      {
+        "tool": "company_details",
+        "param": "company_id"
+      },
+      {
+        "tool": "mailcheck",
+        "param": "domain"
+      },
+      {
+        "tool": "get_products_in_category",
+        "param": "skip"
+      },
+      {
+        "tool": "get_products_in_category",
+        "param": "limit"
+      },
+      {
+        "tool": "get_products_in_category",
+        "param": "category"
+      },
+      {
+        "tool": "product_by_id",
+        "param": "product_id"
+      },
+      {
+        "tool": "navigations_get_node_content",
+        "param": "is_id"
+      }
+    ],
+    "bare_collection_array": [
+      {
+        "tool": "create_histogram",
+        "param": "data",
+        "type_expr": "list"
+      },
+      {
+        "tool": "whole_foods_order",
+        "param": "item_list",
+        "type_expr": "list"
+      },
+      {
+        "tool": "place_safeway_order",
+        "param": "items",
+        "type_expr": "list"
+      },
+      {
+        "tool": "place_safeway_order",
+        "param": "quantity",
+        "type_expr": "list"
+      },
+      {
+        "tool": "is_subset",
+        "param": "set1",
+        "type_expr": "set"
+      },
+      {
+        "tool": "is_subset",
+        "param": "set2",
+        "type_expr": "set"
+      },
+      {
+        "tool": "remove_duplicates",
+        "param": "lst",
+        "type_expr": "List"
+      },
+      {
+        "tool": "remove_duplicates",
+        "param": "lst",
+        "type_expr": "List"
+      },
+      {
+        "tool": "remove_duplicates",
+        "param": "lst",
+        "type_expr": "List"
+      },
+      {
+        "tool": "split_list",
+        "param": "lst",
+        "type_expr": "List"
+      }
+    ],
+    "schema_rejected_row": [
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      },
+      {
+        "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "train": {
+    "raw_type_counts": {
+      "str": 161313,
+      "int": 88307,
+      "float": 29876,
+      "List[int]": 7425,
+      "List[float]": 6400,
+      "bool": 5940,
+      "list": 1721,
+      "Tuple[float, float]": 1309,
+      "List[List[int]]": 1206,
+      "List": 1196,
+      "List[str]": 1177,
+      "List[Union[int, float]]": 1007,
+      "Union[int, float]": 1007,
+      "Dict": 800,
+      "List[List[float]]": 614,
+      "Callable[[float], float]": 476,
+      "set": 454,
+      "List[Tuple[float, float]]": 391,
+      "List[List[str]]": 340,
+      "List[Tuple[int, int]]": 163,
+      "Tuple[int, int]": 163,
+      "str, default 'London'": 15
+    },
+    "mapped_schema_counts": {
+      "string": 161313,
+      "integer": 88307,
+      "number": 29876,
+      "list_array": 18723,
+      "boolean": 5940,
+      "bare_list_array": 2917,
+      "tuple_array": 1472,
+      "union_anyOf": 1007,
+      "object": 800,
+      "bare_set_array": 454
+    },
+    "flag_counts": {
+      "default_implies_optional": 123902,
+      "bare_collection_array": 3371,
+      "schema_rejected_row": 491
+    },
+    "sample_flagged_cases": {
+      "default_implies_optional": [
+        {
+          "tool": "fetch_manga",
+          "param": "page"
+        },
+        {
+          "tool": "fetch_manga",
+          "param": "genres"
+        },
+        {
+          "tool": "most_expensive",
+          "param": "sort"
+        },
+        {
+          "tool": "most_expensive",
+          "param": "page"
+        },
+        {
+          "tool": "title_details",
+          "param": "ids"
+        },
+        {
+          "tool": "town",
+          "param": "town"
+        },
+        {
+          "tool": "search_countries_by_continent",
+          "param": "continent"
+        },
+        {
+          "tool": "search",
+          "param": "q"
+        },
+        {
+          "tool": "sticker_trending",
+          "param": "s"
+        },
+        {
+          "tool": "get_user_profile",
+          "param": "username"
+        }
+      ],
+      "bare_collection_array": [
+        {
+          "tool": "whole_foods_order",
+          "param": "item_list",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "items",
+          "type_expr": "list"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "quantity",
+          "type_expr": "list"
+        },
+        {
+          "tool": "whole_foods_order",
+          "param": "item_list",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "create_histogram",
+          "param": "data",
+          "type_expr": "list"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "items",
+          "type_expr": "list"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "quantity",
+          "type_expr": "list"
+        }
+      ],
+      "schema_rejected_row": [
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        }
+      ]
+    }
+  },
+  "validation_loss_subset": {
+    "raw_type_counts": {
+      "str": 20291,
+      "int": 10955,
+      "float": 3534,
+      "List[int]": 926,
+      "List[float]": 772,
+      "bool": 728,
+      "list": 202,
+      "List": 154,
+      "List[List[int]]": 143,
+      "List[str]": 136,
+      "Tuple[float, float]": 133,
+      "List[Union[int, float]]": 102,
+      "Union[int, float]": 102,
+      "Dict": 86,
+      "List[List[float]]": 58,
+      "Callable[[float], float]": 54,
+      "set": 54,
+      "List[Tuple[float, float]]": 51,
+      "List[List[str]]": 45,
+      "List[Tuple[int, int]]": 21,
+      "Tuple[int, int]": 21,
+      "str, default 'London'": 1
+    },
+    "mapped_schema_counts": {
+      "string": 20291,
+      "integer": 10955,
+      "number": 3534,
+      "list_array": 2254,
+      "boolean": 728,
+      "bare_list_array": 356,
+      "tuple_array": 154,
+      "union_anyOf": 102,
+      "object": 86,
+      "bare_set_array": 54
+    },
+    "flag_counts": {
+      "default_implies_optional": 15539,
+      "bare_collection_array": 410,
+      "schema_rejected_row": 55
+    },
+    "sample_flagged_cases": {
+      "default_implies_optional": [
+        {
+          "tool": "dice_roll_probability",
+          "param": "target_sum"
+        },
+        {
+          "tool": "dice_roll_probability",
+          "param": "num_dice"
+        },
+        {
+          "tool": "tournamentnextmainevents",
+          "param": "page"
+        },
+        {
+          "tool": "tournamentnextmainevents",
+          "param": "tournamentid"
+        },
+        {
+          "tool": "fixtures_by_date",
+          "param": "date"
+        },
+        {
+          "tool": "matchstreakodds",
+          "param": "is_id"
+        },
+        {
+          "tool": "played",
+          "param": "content_type"
+        },
+        {
+          "tool": "played",
+          "param": "limit"
+        },
+        {
+          "tool": "played",
+          "param": "page"
+        },
+        {
+          "tool": "get_player_details",
+          "param": "name"
+        }
+      ],
+      "bare_collection_array": [
+        {
+          "tool": "create_histogram",
+          "param": "data",
+          "type_expr": "list"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "count_occurrences",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "count_occurrences",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "split_list",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "items",
+          "type_expr": "list"
+        }
+      ],
+      "schema_rejected_row": [
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]"
+        }
+      ]
+    }
+  }
+}

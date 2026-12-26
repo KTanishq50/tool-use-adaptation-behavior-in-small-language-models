@@ -1,0 +1,26 @@
+[
+  {
+    "step": 250,
+    "epoch": 0.4696,
+    "probe_note": null,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "sample_generation": null
+  },
+  {
+    "step": 500,
+    "epoch": 0.9392,
+    "probe_note": null,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "sample_generation": null
+  },
+  {
+    "step": 533,
+    "epoch": 1.0,
+    "probe_note": null,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "sample_generation": null
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "experiment": "When2Call Attention-only LoRA",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "run_directory": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained_w2c/LLM_Research/when2call/attention_lora/run_01",
+  "output_directory": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained_w2c/LLM_Research/when2call/attention_lora/run_01/research_analysis",
+  "training_records": 35,
+  "training_unique_steps": 35,
+  "training_first_step": 25,
+  "training_last_step": 875,
+  "evaluation_records": 4,
+  "generation_records": 4,
+  "gradient_timing_state": [
+    "timing_unverified"
+  ],
+  "plot_count": 17,
+  "skipped_plots": [],
+  "loss": {
+    "first": 1.6542172241210937,
+    "last": 0.34793949127197266,
+    "minimum": 0.3407632827758789,
+    "maximum": 1.6542172241210937,
+    "mean": 0.43494715009416846
+  },
+  "grad_norm": {
+    "first": 1.4934128522872925,
+    "last": 0.7848252058029175,
+    "minimum": 0.7302207946777344,
+    "maximum": 1.4934128522872925,
+    "mean": 0.8999905603272574
+  },
+  "trainer_logged_grad_norm": {
+    "first": 1.4934128522872925,
+    "last": 0.7848252058029175,
+    "minimum": 0.7302207946777344,
+    "maximum": 1.4934128522872925,
+    "mean": 0.8999905603272574
+  },
+  "learning_rate": {
+    "first": 0.00010666666666666667,
+    "last": 8.461264936093783e-08,
+    "minimum": 8.461264936093783e-08,
+    "maximum": 0.00019998881018102737,
+    "mean": 0.00010099060489909602
+  },
+  "entropy": {
+    "first": 0.9013928347826003,
+    "last": 0.36018246188759806,
+    "minimum": 0.3418173801898956,
+    "maximum": 0.9013928347826003,
+    "mean": 0.4146790953832013
+  },
+  "mean_token_accuracy": {
+    "first": 0.6472703051567078,
+    "last": 0.879214072227478,
+    "minimum": 0.6472703051567078,
+    "maximum": 0.8798959368467331,
+    "mean": 0.8552382707766124
+  },
+  "peak_vram_gb": {
+    "first": 5.785,
+    "last": 5.785,
+    "minimum": 5.785,
+    "maximum": 5.785,
+    "mean": 5.785
+  },
+  "timing_unverified_lora_A_mean_tensor_grad_l2": {
+    "first": 0.00676865708592816,
+    "last": 0.020834855036643733,
+    "minimum": 0.00676865708592816,
+    "maximum": 0.021630500471967806,
+    "mean": 0.01790700180005543
+  },
+  "timing_unverified_lora_B_mean_tensor_grad_l2": {
+    "first": 0.07874879658388506,
+    "last": 0.07052871377772785,
+    "minimum": 0.06605549381530311,
+    "maximum": 0.07874879658388506,
+    "mean": 0.06963541808274898
+  },
+  "eval_loss": {
+    "first": 0.42550942301750183,
+    "last": 0.359151154756546,
+    "minimum": 0.359151154756546,
+    "maximum": 0.42550942301750183,
+    "mean": 0.381503663957119
+  },
+  "eval_ppl": {
+    "first": 1.5304,
+    "last": 1.4321,
+    "minimum": 1.4321,
+    "maximum": 1.5304,
+    "mean": 1.465025
+  },
+  "best_validation_checkpoint": {
+    "step": 885,
+    "eval_loss": 0.359151154756546,
+    "eval_ppl": 1.4321
+  },
+  "final_evaluation_checkpoint": {
+    "step": 885,
+    "eval_loss": 0.359151154756546,
+    "eval_ppl": 1.4321
+  }
+}

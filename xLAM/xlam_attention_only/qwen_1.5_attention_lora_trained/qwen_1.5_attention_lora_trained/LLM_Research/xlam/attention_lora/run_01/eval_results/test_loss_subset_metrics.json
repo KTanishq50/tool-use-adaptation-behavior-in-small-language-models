@@ -1,0 +1,16 @@
+{
+  "test_loss_subset_stats": {
+    "raw_count": 6000,
+    "kept_within_max_len": 5931,
+    "excluded_total": 69,
+    "invalid_or_rejected_rows": 65,
+    "excluded_overlen_gt_max_length": 4,
+    "max_length": 2048
+  },
+  "test_loss_metrics": {
+    "test_loss": 0.02710416354238987,
+    "eval_entropy": 0.02796456775919579,
+    "eval_mean_token_accuracy": 0.9926076759298509,
+    "eval_num_tokens": 4206018.0
+  }
+}

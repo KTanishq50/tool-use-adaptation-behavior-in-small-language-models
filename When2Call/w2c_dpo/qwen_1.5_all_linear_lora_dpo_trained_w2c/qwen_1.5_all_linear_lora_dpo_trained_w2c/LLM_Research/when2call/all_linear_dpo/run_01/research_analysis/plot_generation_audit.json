@@ -1,0 +1,92 @@
+[
+  {
+    "filename": "01_dpo_training_loss.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "02_learning_rate.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "03_global_gradient_norm.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "04_gradient_norm_threshold_reference.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "05_training_entropy.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "06_mean_token_accuracy.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "07_chosen_vs_rejected_rewards.png",
+    "status": "generated",
+    "series": 2
+  },
+  {
+    "filename": "08_reward_margin.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "09_pairwise_reward_accuracy.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "10_chosen_rejected_log_probabilities.png",
+    "status": "generated",
+    "series": 2
+  },
+  {
+    "filename": "11_chosen_rejected_logits.png",
+    "status": "generated",
+    "series": 2
+  },
+  {
+    "filename": "12_all_projection_gradient_magnitudes.png",
+    "status": "generated",
+    "series": 7
+  },
+  {
+    "filename": "13_attention_projection_gradients.png",
+    "status": "generated",
+    "series": 4
+  },
+  {
+    "filename": "14_mlp_projection_gradients.png",
+    "status": "generated",
+    "series": 3
+  },
+  {
+    "filename": "16_attention_vs_mlp_gradient_magnitude.png",
+    "status": "generated",
+    "series": 2
+  },
+  {
+    "filename": "17_lora_A_B_gradient_magnitudes.png",
+    "status": "generated",
+    "series": 2
+  },
+  {
+    "filename": "18_lora_B_over_A_gradient_ratio.png",
+    "status": "generated",
+    "series": 1
+  },
+  {
+    "filename": "peak_vram_usage.png",
+    "status": "generated",
+    "series": 1
+  }
+]

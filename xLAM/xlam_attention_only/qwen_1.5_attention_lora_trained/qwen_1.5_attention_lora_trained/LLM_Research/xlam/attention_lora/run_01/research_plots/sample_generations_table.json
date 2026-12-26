@@ -1,0 +1,119 @@
+[
+  {
+    "step": 250,
+    "epoch": 0.0842,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 1
+  },
+  {
+    "step": 500,
+    "epoch": 0.1684,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 2
+  },
+  {
+    "step": 750,
+    "epoch": 0.2527,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 3
+  },
+  {
+    "step": 1000,
+    "epoch": 0.3369,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5}}\n</tool_call><|im_end|>",
+    "_file_line": 4
+  },
+  {
+    "step": 1250,
+    "epoch": 0.4211,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 5
+  },
+  {
+    "step": 1500,
+    "epoch": 0.5053,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 6
+  },
+  {
+    "step": 1750,
+    "epoch": 0.5896,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 7
+  },
+  {
+    "step": 2000,
+    "epoch": 0.6738,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 8
+  },
+  {
+    "step": 2250,
+    "epoch": 0.758,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 9
+  },
+  {
+    "step": 2500,
+    "epoch": 0.8422,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 10
+  },
+  {
+    "step": 2750,
+    "epoch": 0.9265,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 11
+  },
+  {
+    "step": 2969,
+    "epoch": 1.0,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 12
+  },
+  {
+    "step": 2969,
+    "epoch": 1.0,
+    "probe_note": "Format/JSON smoke check on one fixed prompt only; not tool-calling accuracy.",
+    "hit_eos": true,
+    "probe_first_call_json_valid": true,
+    "sample_generation": "<tool_call>\n{\"name\": \"dice_roll_probability\", \"arguments\": {\"target_sum\": 10, \"num_dice\": 5, \"num_faces\": 4}}\n</tool_call><|im_end|>",
+    "_file_line": 13
+  }
+]

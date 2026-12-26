@@ -1,0 +1,4 @@
+step,epoch,eval_loss,eval_ppl,adapter_q_proj_mean_weight_l2,adapter_k_proj_mean_weight_l2,adapter_v_proj_mean_weight_l2,adapter_o_proj_mean_weight_l2,adapter_gate_proj_mean_weight_l2,adapter_up_proj_mean_weight_l2,adapter_down_proj_mean_weight_l2
+250,0.4696,0.057188402861356735,1.0589,1.488279,1.307685,1.301617,1.474541,1.966911,1.849374,1.618278
+500,0.9392,0.04180708900094032,1.0427,1.488725,1.307715,1.301783,1.475244,1.96813,1.850639,1.619307
+533,1.0,0.04160213842988014,1.0425,1.488724,1.307714,1.301782,1.475244,1.96813,1.850638,1.619305

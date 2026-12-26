@@ -1,0 +1,200 @@
+{
+  "status": "PREFLIGHT_PASSED",
+  "preflight_only": false,
+  "run_tag": "run_01",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "supervision_policy": "final_assistant_turn_only",
+  "allow_multi_assistant_turns": false,
+  "split_manifest": {
+    "current_source_candidate": "hf://nvidia/When2Call",
+    "dataset_config": "train_sft",
+    "actual_loaded_split_source": "newly_created:/kaggle/working/LLM_Research/when2call/shared_train_val_split",
+    "original_split_source": "hf://nvidia/When2Call (config=train_sft)",
+    "original_split_seed": 42,
+    "original_val_split_ratio": 0.05,
+    "current_run_seed": 42,
+    "current_run_val_split_ratio": 0.05,
+    "baseline_fingerprint_checked_against": null,
+    "raw_train_rows": 14250,
+    "raw_val_rows": 750,
+    "train_split_fingerprint": "10ddf46dce3384094adfd0299374c09f12099a22f1491f8ee2110cd781d0db4a",
+    "val_split_fingerprint": "506f3d9e8c4664e884c4da0b28ad227350835a2f6b28189cb45c97ccff7bceb4",
+    "combined_split_fingerprint": "0e4178bb71cff214d8301f093cc6180b2420f4a1c0a761b09488ee78a6577a5b"
+  },
+  "shared_split_dir": "/kaggle/working/LLM_Research/when2call/shared_train_val_split",
+  "shared_split_archive": "/kaggle/working/LLM_Research/when2call/archives/when2call_shared_train_val_split.tar.gz",
+  "schema_audit_path": "/kaggle/working/LLM_Research/when2call/all_linear_lora/run_01/logs/schema_conversion_audit.json",
+  "clip_timing_check": {
+    "checked": true,
+    "timing_state": "timing_unverified",
+    "line_indices": {
+      "clip_grad_norm_": null,
+      "on_pre_optimizer_step": null,
+      "optimizer.step": null
+    }
+  },
+  "computed_warmup_steps": 45,
+  "estimated_total_steps_single_gpu": 885,
+  "train_stats": {
+    "raw_count": 14250,
+    "raw_tool_bearing_examples": 12144,
+    "raw_no_tool_examples": 2106,
+    "converted_valid_rows": 14158,
+    "flagged_non_rejected_valid_rows": 6832,
+    "converted_tool_bearing_examples": 12052,
+    "converted_no_tool_examples": 2106,
+    "rejected_rows_total": 92,
+    "rejected_tool_bearing_examples": 92,
+    "rejected_no_tool_examples": 0,
+    "rejection_categories": {
+      "duplicate_tool_definition": 47,
+      "schema_or_format_error": 45
+    },
+    "rejected_tool_call_without_tools_count": 0,
+    "rejection_reasons": {
+      "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]": 43,
+      "Duplicate tool definition for 'search'": 13,
+      "Duplicate tool definition for 'measure_distance'": 7,
+      "Duplicate tool definition for 'menudetails'": 3,
+      "Duplicate tool definition for 'retrieve_response'": 3,
+      "Duplicate tool definition for 'fixtures'": 2,
+      "Duplicate tool definition for 'auto_complete'": 2,
+      "Duplicate tool definition for 'get_anime_by_id'": 2,
+      "Duplicate tool definition for 'translate'": 2,
+      "Unrecognized type \"str, default 'London'\" in v1_worldtime.city": 2,
+      "Duplicate tool definition for 'product_offers'": 2,
+      "Duplicate tool definition for 'products_list'": 2,
+      "Duplicate tool definition for 'directions_between_2_locations'": 2,
+      "Duplicate tool definition for 'validate_email'": 1,
+      "Duplicate tool definition for 'artist_albums'": 1,
+      "Duplicate tool definition for 'get_articles'": 1,
+      "Duplicate tool definition for 'loginuser'": 1,
+      "Duplicate tool definition for 'artist_discovered_on'": 1,
+      "Duplicate tool definition for 'searchjobs'": 1,
+      "Duplicate tool definition for 'getpetbyid'": 1
+    },
+    "kept_within_max_len": 14154,
+    "final_tool_bearing_examples": 12048,
+    "final_no_tool_examples": 2106,
+    "final_multi_assistant_examples": 0,
+    "final_response_matrix_counts": {
+      "text_with_tools": 12048,
+      "text_without_tools": 2106
+    },
+    "tool_bearing_retention_pct": 99.21,
+    "excluded_total": 96,
+    "excluded_overlen_gt_max_length": 4,
+    "excluded_overlen_pct_of_valid": 0.03,
+    "boundary_tokenization_diff_rows": 0,
+    "excluded_overlen_breakdown": {
+      "by_has_tools": {
+        "with_tools": 4
+      },
+      "by_response_matrix_category": {
+        "text_with_tools": 4
+      },
+      "by_num_tool_calls": {
+        "0": 4
+      },
+      "by_turn_bucket": {
+        "single_turn_le2": 4
+      }
+    },
+    "partial_completion_truncated_if_unfiltered": 0,
+    "full_completion_dropped_if_unfiltered": 4,
+    "token_length_distributions_valid_rows": {
+      "prompt_tokens": {
+        "count": 14158,
+        "min": 36,
+        "mean": 443.53,
+        "max": 2479
+      },
+      "completion_tokens": {
+        "count": 14158,
+        "min": 12,
+        "mean": 28.23,
+        "max": 72
+      },
+      "combined_concat_tokens": {
+        "count": 14158,
+        "min": 59,
+        "mean": 471.76,
+        "max": 2506
+      }
+    },
+    "max_length": 2048
+  },
+  "val_stats": {
+    "raw_count": 750,
+    "raw_tool_bearing_examples": 633,
+    "raw_no_tool_examples": 117,
+    "converted_valid_rows": 745,
+    "flagged_non_rejected_valid_rows": 353,
+    "converted_tool_bearing_examples": 628,
+    "converted_no_tool_examples": 117,
+    "rejected_rows_total": 5,
+    "rejected_tool_bearing_examples": 5,
+    "rejected_no_tool_examples": 0,
+    "rejection_categories": {
+      "schema_or_format_error": 5
+    },
+    "rejected_tool_call_without_tools_count": 0,
+    "rejection_reasons": {
+      "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]": 5
+    },
+    "kept_within_max_len": 744,
+    "final_tool_bearing_examples": 627,
+    "final_no_tool_examples": 117,
+    "final_multi_assistant_examples": 0,
+    "final_response_matrix_counts": {
+      "text_with_tools": 627,
+      "text_without_tools": 117
+    },
+    "tool_bearing_retention_pct": 99.05,
+    "excluded_total": 6,
+    "excluded_overlen_gt_max_length": 1,
+    "excluded_overlen_pct_of_valid": 0.13,
+    "boundary_tokenization_diff_rows": 0,
+    "excluded_overlen_breakdown": {
+      "by_has_tools": {
+        "with_tools": 1
+      },
+      "by_response_matrix_category": {
+        "text_with_tools": 1
+      },
+      "by_num_tool_calls": {
+        "0": 1
+      },
+      "by_turn_bucket": {
+        "single_turn_le2": 1
+      }
+    },
+    "partial_completion_truncated_if_unfiltered": 0,
+    "full_completion_dropped_if_unfiltered": 1,
+    "token_length_distributions_valid_rows": {
+      "prompt_tokens": {
+        "count": 745,
+        "min": 38,
+        "mean": 439.29,
+        "max": 2248
+      },
+      "completion_tokens": {
+        "count": 745,
+        "min": 13,
+        "mean": 28.59,
+        "max": 60
+      },
+      "combined_concat_tokens": {
+        "count": 745,
+        "min": 60,
+        "mean": 467.88,
+        "max": 2275
+      }
+    },
+    "max_length": 2048
+  },
+  "multi_assistant_counts": {
+    "train": 0,
+    "validation": 0
+  }
+}

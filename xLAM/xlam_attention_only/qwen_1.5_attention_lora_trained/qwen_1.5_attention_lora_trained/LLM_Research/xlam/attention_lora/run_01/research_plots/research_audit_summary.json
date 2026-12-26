@@ -1,0 +1,113 @@
+{
+  "experiment": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "dataset": "Salesforce/xlam-function-calling-60k",
+    "experiment": "Attention-only LoRA"
+  },
+  "source_files": {
+    "trainer_metrics": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained/LLM_Research/xlam/attention_lora/run_01/logs/trainer_metrics.jsonl",
+    "step_gradients": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained/LLM_Research/xlam/attention_lora/run_01/logs/step_gradients.jsonl",
+    "eval_diagnostics": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained/LLM_Research/xlam/attention_lora/run_01/logs/eval_diagnostics.jsonl",
+    "sample_generations": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained/LLM_Research/xlam/attention_lora/run_01/logs/sample_generations.jsonl"
+  },
+  "record_counts": {
+    "trainer_raw": 126,
+    "trainer_clean": 118,
+    "gradient_raw": 126,
+    "gradient_clean": 118,
+    "evaluation_raw": 13,
+    "evaluation_clean": 12,
+    "generation_probes": 13
+  },
+  "duplicate_audit": {
+    "trainer": {
+      "records_before": 126,
+      "duplicate_records": 16,
+      "duplicate_steps": 8,
+      "records_after": 118
+    },
+    "gradients": {
+      "records_before": 126,
+      "duplicate_records": 16,
+      "duplicate_steps": 8,
+      "records_after": 118
+    },
+    "evaluation": {
+      "records_before": 13,
+      "duplicate_records": 2,
+      "duplicate_steps": 1,
+      "records_after": 12
+    },
+    "policy": "Keep last occurrence in JSONL file order"
+  },
+  "malformed_records": {
+    "trainer_metrics": 0,
+    "step_gradients": 0,
+    "eval_diagnostics": 0,
+    "sample_generations": 0
+  },
+  "training_metrics": {
+    "loss": {
+      "first": 0.05345181465148926,
+      "last": 0.02959929943084717,
+      "minimum": 0.015361043214797974,
+      "maximum": 0.05434463024139404
+    },
+    "gradient_norm": {
+      "mean": 0.12940800978439088,
+      "median": 0.11943838372826576,
+      "minimum": 0.006694839335978031,
+      "maximum": 0.7757847309112549
+    },
+    "learning_rate": {
+      "maximum": 0.00019996775603080172,
+      "last": 2.2392012985628098e-08
+    },
+    "token_accuracy": {
+      "first": 0.9879006290435791,
+      "last": 0.9926682060956955
+    }
+  },
+  "validation": {
+    "best_eval_step": 2750,
+    "best_eval_loss": 0.02527504414319992,
+    "valid_eval_records": 11
+  },
+  "gradient_clipping": {
+    "configured_max_grad_norm": 1.0,
+    "logged_clip_pct_all_zero": true,
+    "note": "clip_pct is not plotted because it is zero throughout. Gradient norm is plotted against the configured threshold."
+  },
+  "interpretation_notes": [
+    "Training token accuracy is a training diagnostic, not test accuracy.",
+    "Mean tensor gradient L2 is not a whole-layer gradient norm.",
+    "Normalized projection gradient values are relative logged magnitudes, not full-model gradient contribution percentages.",
+    "LoRA B/A ratio compares mean tensor gradient magnitudes.",
+    "Adapter weight magnitude is not parameter displacement.",
+    "Normalized adapter weight magnitude is relative to the first observed checkpoint.",
+    "Generalization gap is validation loss minus interpolated training loss.",
+    "Generalization gap interpolation is restricted to the observed training-step range.",
+    "Wall-clock and throughput plots are excluded because the source timing counters are not reliable across resumed logging."
+  ],
+  "generated_plots": [
+    "01_training_loss.png",
+    "02_train_vs_validation_loss.png",
+    "03_generalization_gap.png",
+    "04_learning_rate_schedule.png",
+    "05_gradient_norm_trajectory.png",
+    "06_gradient_norm_distribution.png",
+    "07_gradient_clipping_threshold.png",
+    "08_normalized_projection_gradient_distribution.png",
+    "09_training_token_accuracy.png",
+    "10_training_entropy.png",
+    "11_attention_projection_gradient_magnitudes.png",
+    "12_lora_A_B_gradient_magnitudes.png",
+    "13_lora_B_to_A_gradient_ratio.png",
+    "14_adapter_weight_magnitudes.png",
+    "15_normalized_adapter_weight_magnitudes.png",
+    "16_validation_perplexity.png",
+    "17_gradient_norm_anomalies.png",
+    "18_training_loss_changes.png",
+    "19_peak_vram_usage.png"
+  ]
+}

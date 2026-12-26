@@ -1,0 +1,48 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "train_sft",
+  "dataset_name": "when2_call",
+  "dataset_size": 21177699,
+  "description": "",
+  "download_size": 23867125,
+  "features": {
+    "tools": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "messages": {
+      "feature": {
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 45044824,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 21177699,
+      "num_examples": 15000,
+      "dataset_name": "when2_call"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

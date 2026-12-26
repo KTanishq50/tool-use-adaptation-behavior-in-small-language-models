@@ -1,0 +1,4 @@
+step,validation_loss,training_loss,validation_minus_training_loss,status
+250,0.057188402861356735,0.03817598104476929,0.019012421816587445,Training loss interpolated between logged steps
+500,0.04180708900094032,0.08034043312072754,-0.03853334411978722,Training loss interpolated between logged steps
+533,0.04160213842988014,,,Excluded: outside logged training-step range

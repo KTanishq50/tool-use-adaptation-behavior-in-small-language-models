@@ -1,0 +1,34 @@
+{
+  "trainer": {
+    "file": "trainer_metrics",
+    "records_before": 21,
+    "records_after": 21,
+    "duplicate_steps": 0,
+    "minimum_step": 25,
+    "maximum_step": 525
+  },
+  "gradients": {
+    "file": "step_gradients",
+    "records_before": 21,
+    "records_after": 21,
+    "duplicate_steps": 0,
+    "minimum_step": 25,
+    "maximum_step": 525
+  },
+  "eval": {
+    "file": "eval_diagnostics",
+    "records_before": 3,
+    "records_after": 3,
+    "duplicate_steps": 0,
+    "minimum_step": 250,
+    "maximum_step": 533
+  },
+  "generations": {
+    "file": "sample_generations",
+    "records_before": 3,
+    "records_after": 3,
+    "duplicate_steps": 0,
+    "minimum_step": 250,
+    "maximum_step": 533
+  }
+}

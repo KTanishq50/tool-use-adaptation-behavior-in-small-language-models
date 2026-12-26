@@ -1,0 +1,55 @@
+{
+  "shared_steps": 35,
+  "comparisons": {
+    "trainer_logged_grad_norm": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_q_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_k_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_v_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_o_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_gate_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_up_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_down_proj_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_lora_A_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "timing_unverified_lora_B_mean_tensor_grad_l2": {
+      "compared_steps": 35,
+      "max_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    }
+  }
+}

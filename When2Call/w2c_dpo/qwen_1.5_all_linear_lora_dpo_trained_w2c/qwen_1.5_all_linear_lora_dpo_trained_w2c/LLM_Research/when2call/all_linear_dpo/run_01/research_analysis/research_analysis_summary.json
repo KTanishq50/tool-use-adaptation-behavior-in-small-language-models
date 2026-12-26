@@ -1,0 +1,391 @@
+{
+  "run_directory": "/content/drive/MyDrive/LLM_Research/qwen_1.5_all_linear_lora_dpo_trained_w2c/LLM_Research/when2call/all_linear_dpo/run_01",
+  "log_directory": "/content/drive/MyDrive/LLM_Research/qwen_1.5_all_linear_lora_dpo_trained_w2c/LLM_Research/when2call/all_linear_dpo/run_01/logs",
+  "training_records": 21,
+  "training_first_step": 25,
+  "training_last_logged_step": 525,
+  "evaluation_records": 3,
+  "evaluation_steps": [
+    250,
+    500,
+    533
+  ],
+  "generation_probe_records": 3,
+  "malformed_records": {
+    "trainer": 0,
+    "gradients": 0,
+    "evaluation": 0,
+    "generations": 0
+  },
+  "gradient_timing_states": [
+    "timing_unverified"
+  ],
+  "gradient_timing_warning": "Gradient timing is unverified. Do not claim that timing_unverified_* values are definitely pre-clipping or post-clipping measurements.",
+  "training_metrics": {
+    "loss": {
+      "count": 21,
+      "min": 0.015517675876617431,
+      "max": 0.48318794250488284,
+      "first": 0.48318794250488284,
+      "last": 0.015517675876617431
+    },
+    "grad_norm": {
+      "count": 21,
+      "min": 0.004288374911993742,
+      "max": 11.971623420715332,
+      "first": 1.5473475456237793,
+      "last": 0.016074450686573982
+    },
+    "learning_rate": {
+      "count": 21,
+      "min": 3.9019413611907086e-08,
+      "max": 4.976714865090827e-05,
+      "first": 4.4444444444444447e-05,
+      "last": 3.9019413611907086e-08
+    },
+    "entropy": {
+      "count": 21,
+      "min": 0.1856765691190958,
+      "max": 0.4348189768195152,
+      "first": 0.4348189768195152,
+      "last": 0.20551395496353508
+    },
+    "mean_token_accuracy": {
+      "count": 21,
+      "min": 0.8272255498170853,
+      "max": 0.8754182589054108,
+      "first": 0.8754182589054108,
+      "last": 0.8389969962835312
+    },
+    "peak_vram_gb": {
+      "count": 21,
+      "min": 4.723,
+      "max": 5.336,
+      "first": 4.723,
+      "last": 5.336
+    }
+  },
+  "reward_metrics": {
+    "rewards/chosen": {
+      "count": 21,
+      "min": -3.176348869204521,
+      "max": 0.038891306253499354,
+      "first": 0.038891306253499354,
+      "last": -2.634575843811035
+    },
+    "rewards/rejected": {
+      "count": 21,
+      "min": -16.154694337844848,
+      "max": -0.6265643917786656,
+      "first": -0.6265643917786656,
+      "last": -14.651864624023437
+    },
+    "rewards/margins": {
+      "count": 21,
+      "min": 0.665455701178289,
+      "max": 12.978345415592194,
+      "first": 0.665455701178289,
+      "last": 12.017288751602173
+    },
+    "rewards/accuracies": {
+      "count": 21,
+      "min": 0.825,
+      "max": 0.995,
+      "first": 0.825,
+      "last": 0.9925
+    }
+  },
+  "evaluation_metrics": {
+    "eval_loss": {
+      "count": 3,
+      "min": 0.04160213842988014,
+      "max": 0.057188402861356735,
+      "first": 0.057188402861356735,
+      "last": 0.04160213842988014
+    },
+    "eval_ppl": {
+      "count": 3,
+      "min": 1.0425,
+      "max": 1.0589,
+      "first": 1.0589,
+      "last": 1.0425
+    }
+  },
+  "reward_margin_identity_audit": {
+    "records_checked": 21,
+    "max_absolute_error": 1.0356307100778395e-07,
+    "mean_absolute_error": 3.279089790174185e-08,
+    "identity_holds_within_1e-5": true
+  },
+  "gradient_log_consistency_audit": {
+    "trainer_records": 21,
+    "gradient_records": 21,
+    "common_steps": 21,
+    "compared_columns": [
+      "trainer_logged_grad_norm",
+      "timing_unverified_lora_A_mean_tensor_grad_l2",
+      "timing_unverified_lora_B_mean_tensor_grad_l2",
+      "timing_unverified_q_proj_mean_tensor_grad_l2",
+      "timing_unverified_k_proj_mean_tensor_grad_l2",
+      "timing_unverified_v_proj_mean_tensor_grad_l2",
+      "timing_unverified_o_proj_mean_tensor_grad_l2",
+      "timing_unverified_gate_proj_mean_tensor_grad_l2",
+      "timing_unverified_up_proj_mean_tensor_grad_l2",
+      "timing_unverified_down_proj_mean_tensor_grad_l2"
+    ],
+    "maximum_absolute_difference": {
+      "trainer_logged_grad_norm": 0.0,
+      "timing_unverified_lora_A_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_lora_B_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_q_proj_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_k_proj_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_v_proj_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_o_proj_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_gate_proj_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_up_proj_mean_tensor_grad_l2": 0.0,
+      "timing_unverified_down_proj_mean_tensor_grad_l2": 0.0
+    }
+  },
+  "adapter_norm_checkpoint_table": [
+    {
+      "module": "q_proj",
+      "step": 250,
+      "mean_weight_l2": 1.488279,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "q_proj",
+      "step": 500,
+      "mean_weight_l2": 1.488725,
+      "relative_change_pct": 0.029967499373451112
+    },
+    {
+      "module": "q_proj",
+      "step": 533,
+      "mean_weight_l2": 1.488724,
+      "relative_change_pct": 0.02990030767080487
+    },
+    {
+      "module": "k_proj",
+      "step": 250,
+      "mean_weight_l2": 1.307685,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "k_proj",
+      "step": 500,
+      "mean_weight_l2": 1.307715,
+      "relative_change_pct": 0.002294130467195288
+    },
+    {
+      "module": "k_proj",
+      "step": 533,
+      "mean_weight_l2": 1.307714,
+      "relative_change_pct": 0.0022176594516309933
+    },
+    {
+      "module": "v_proj",
+      "step": 250,
+      "mean_weight_l2": 1.301617,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "v_proj",
+      "step": 500,
+      "mean_weight_l2": 1.301783,
+      "relative_change_pct": 0.01275336754205103
+    },
+    {
+      "module": "v_proj",
+      "step": 533,
+      "mean_weight_l2": 1.301782,
+      "relative_change_pct": 0.012676540026745897
+    },
+    {
+      "module": "o_proj",
+      "step": 250,
+      "mean_weight_l2": 1.474541,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "o_proj",
+      "step": 500,
+      "mean_weight_l2": 1.475244,
+      "relative_change_pct": 0.047675853028161796
+    },
+    {
+      "module": "o_proj",
+      "step": 533,
+      "mean_weight_l2": 1.475244,
+      "relative_change_pct": 0.047675853028161796
+    },
+    {
+      "module": "gate_proj",
+      "step": 250,
+      "mean_weight_l2": 1.966911,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "gate_proj",
+      "step": 500,
+      "mean_weight_l2": 1.96813,
+      "relative_change_pct": 0.06197535119789599
+    },
+    {
+      "module": "gate_proj",
+      "step": 533,
+      "mean_weight_l2": 1.96813,
+      "relative_change_pct": 0.06197535119789599
+    },
+    {
+      "module": "up_proj",
+      "step": 250,
+      "mean_weight_l2": 1.849374,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "up_proj",
+      "step": 500,
+      "mean_weight_l2": 1.850639,
+      "relative_change_pct": 0.06840152397513677
+    },
+    {
+      "module": "up_proj",
+      "step": 533,
+      "mean_weight_l2": 1.850638,
+      "relative_change_pct": 0.06834745162416223
+    },
+    {
+      "module": "down_proj",
+      "step": 250,
+      "mean_weight_l2": 1.618278,
+      "relative_change_pct": 0.0
+    },
+    {
+      "module": "down_proj",
+      "step": 500,
+      "mean_weight_l2": 1.619307,
+      "relative_change_pct": 0.06358610819647836
+    },
+    {
+      "module": "down_proj",
+      "step": 533,
+      "mean_weight_l2": 1.619305,
+      "relative_change_pct": 0.06346252003672781
+    }
+  ],
+  "plot_audit": [
+    {
+      "filename": "01_dpo_training_loss.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "02_learning_rate.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "03_global_gradient_norm.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "04_gradient_norm_threshold_reference.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "05_training_entropy.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "06_mean_token_accuracy.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "07_chosen_vs_rejected_rewards.png",
+      "status": "generated",
+      "series": 2
+    },
+    {
+      "filename": "08_reward_margin.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "09_pairwise_reward_accuracy.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "10_chosen_rejected_log_probabilities.png",
+      "status": "generated",
+      "series": 2
+    },
+    {
+      "filename": "11_chosen_rejected_logits.png",
+      "status": "generated",
+      "series": 2
+    },
+    {
+      "filename": "12_all_projection_gradient_magnitudes.png",
+      "status": "generated",
+      "series": 7
+    },
+    {
+      "filename": "13_attention_projection_gradients.png",
+      "status": "generated",
+      "series": 4
+    },
+    {
+      "filename": "14_mlp_projection_gradients.png",
+      "status": "generated",
+      "series": 3
+    },
+    {
+      "filename": "16_attention_vs_mlp_gradient_magnitude.png",
+      "status": "generated",
+      "series": 2
+    },
+    {
+      "filename": "17_lora_A_B_gradient_magnitudes.png",
+      "status": "generated",
+      "series": 2
+    },
+    {
+      "filename": "18_lora_B_over_A_gradient_ratio.png",
+      "status": "generated",
+      "series": 1
+    },
+    {
+      "filename": "peak_vram_usage.png",
+      "status": "generated",
+      "series": 1
+    }
+  ],
+  "generated_plot_files": [
+    "01_dpo_training_loss.png",
+    "02_learning_rate.png",
+    "03_global_gradient_norm.png",
+    "04_gradient_norm_threshold_reference.png",
+    "05_training_entropy.png",
+    "06_mean_token_accuracy.png",
+    "07_chosen_vs_rejected_rewards.png",
+    "08_reward_margin.png",
+    "09_pairwise_reward_accuracy.png",
+    "10_chosen_rejected_log_probabilities.png",
+    "11_chosen_rejected_logits.png",
+    "12_all_projection_gradient_magnitudes.png",
+    "13_attention_projection_gradients.png",
+    "14_mlp_projection_gradients.png",
+    "15_normalized_projection_gradient_distribution.png",
+    "16_attention_vs_mlp_gradient_magnitude.png",
+    "17_lora_A_B_gradient_magnitudes.png",
+    "18_lora_B_over_A_gradient_ratio.png",
+    "19_robust_gradient_norm_deviation.png",
+    "peak_vram_usage.png"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "shared_step_count": 118,
+  "trainer_step_count": 118,
+  "gradient_step_count": 118,
+  "column_comparisons": {
+    "trainer_logged_grad_norm": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "q_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "k_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "v_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "o_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "gate_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "up_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "down_proj_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "lora_A_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "lora_B_mean_tensor_grad_l2": {
+      "compared_steps": 118,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    }
+  }
+}

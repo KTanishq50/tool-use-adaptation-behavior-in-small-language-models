@@ -1,0 +1,1530 @@
+{
+  "split_manifest": {
+    "current_source_candidate": "hf://nvidia/When2Call",
+    "dataset_config": "train_pref",
+    "actual_loaded_split_source": "newly_created:/kaggle/working/LLM_Research/when2call/shared_pref_train_val_split",
+    "original_split_source": "hf://nvidia/When2Call (config=train_pref)",
+    "original_split_seed": 42,
+    "original_val_split_ratio": 0.05,
+    "current_run_seed": 42,
+    "current_run_val_split_ratio": 0.05,
+    "baseline_fingerprint_checked_against": null,
+    "raw_train_rows": 8550,
+    "raw_val_rows": 450,
+    "train_split_fingerprint": "685f4d25e429781bd16bac8a4a0e4589e85c56a40910a070ae4f21e146924b66",
+    "val_split_fingerprint": "0400434ebd161283942f82ebb55ece2e65c4549535ef1bbc42cb642bb198695c",
+    "combined_split_fingerprint": "b7594c21bfee601d23689b4a94fc01cc995c1ddc6d281726a1460ff87cf53ad2"
+  },
+  "supervision_policy": "dpo_preference_pairs_chosen_strict_rejected_lenient",
+  "allow_multi_assistant_turns": false,
+  "train": {
+    "raw_type_counts": {
+      "str": 31541,
+      "int": 13471,
+      "float": 2575,
+      "bool": 1273,
+      "List[int]": 726,
+      "List[float]": 707,
+      "list": 383,
+      "List": 201,
+      "List[str]": 151,
+      "Dict": 130,
+      "List[List[int]]": 112,
+      "Tuple[float, float]": 103,
+      "set": 94,
+      "List[List[float]]": 68,
+      "List[Union[int, float]]": 54,
+      "Union[int, float]": 54,
+      "List[List[str]]": 52,
+      "List[Tuple[float, float]]": 33,
+      "Callable[[float], float]": 28,
+      "List[Tuple[int, int]]": 10,
+      "Tuple[int, int]": 10,
+      "str, default 'London'": 2
+    },
+    "mapped_schema_counts": {
+      "string": 31541,
+      "integer": 13471,
+      "number": 2575,
+      "list_array": 1913,
+      "boolean": 1273,
+      "bare_list_array": 584,
+      "bare_dict_object": 130,
+      "tuple_array": 113,
+      "bare_set_array": 94,
+      "union_anyOf": 54
+    },
+    "role_sequence_counts": {
+      "user": 8550
+    },
+    "response_matrix_counts": {
+      "both_text": 3776,
+      "chosen_tool_call_vs_rejected_text": 2850,
+      "chosen_text_vs_rejected_tool_call": 1894
+    },
+    "arg_validation_summary": {
+      "unknown_argument_keys_non_rejected_flags": 0,
+      "missing_required_keys_non_rejected_flags": 107,
+      "type_mismatches_non_rejected_flags": 140,
+      "nested_structure_mismatches_non_rejected_flags": 408,
+      "unconstrained_dict_args_non_rejected_flags": 28,
+      "blocks_with_json_list": 4744,
+      "rejected_undefined_tool_calls_kept": 678,
+      "duplicate_tool_definitions_deduped": 37
+    },
+    "flag_counts": {
+      "role_sequence": 8550,
+      "default_type_mismatch": 10168,
+      "has_tools": 7710,
+      "multi_tool_context": 5497,
+      "response_matrix_category": 8520,
+      "empty_tools_list": 810,
+      "uppercase_tool_call_tags_normalized": 4744,
+      "tool_call_block_contains_json_list": 4744,
+      "rejected_tool_call_without_tools_kept": 275,
+      "rejected_undefined_tool_call_kept": 678,
+      "bare_collection_array": 678,
+      "bare_dict_object_schema": 130,
+      "rejected_schema_or_format_error": 30,
+      "tool_call_arg_type_mismatch": 140,
+      "duplicate_tool_definition_deduped": 37,
+      "tool_call_missing_required_keys": 107,
+      "tool_call_unconstrained_dict_arg": 28,
+      "tool_call_nested_structure_mismatch": 408
+    },
+    "sample_flagged_cases": {
+      "role_sequence": [
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        }
+      ],
+      "default_type_mismatch": [
+        {
+          "tool": "kda_calculator",
+          "param": "deaths",
+          "declared_type": "int",
+          "default_value": "'1'",
+          "reason": "expected_int_default_got_str:'1'"
+        },
+        {
+          "tool": "kda_calculator",
+          "param": "assists",
+          "declared_type": "int",
+          "default_value": "''",
+          "reason": "expected_int_default_got_str:''"
+        },
+        {
+          "tool": "kda_calculator",
+          "param": "kills",
+          "declared_type": "int",
+          "default_value": "'1'",
+          "reason": "expected_int_default_got_str:'1'"
+        },
+        {
+          "tool": "qrcodepro",
+          "param": "size",
+          "declared_type": "int",
+          "default_value": "'150'",
+          "reason": "expected_int_default_got_str:'150'"
+        },
+        {
+          "tool": "innings_cricket",
+          "param": "event_id",
+          "declared_type": "int",
+          "default_value": "'10188874'",
+          "reason": "expected_int_default_got_str:'10188874'"
+        },
+        {
+          "tool": "inplay",
+          "param": "sp",
+          "declared_type": "int",
+          "default_value": "'1'",
+          "reason": "expected_int_default_got_str:'1'"
+        },
+        {
+          "tool": "get_team_passing_data",
+          "param": "year",
+          "declared_type": "int",
+          "default_value": "'2021'",
+          "reason": "expected_int_default_got_str:'2021'"
+        },
+        {
+          "tool": "getlistings",
+          "param": "offset",
+          "declared_type": "int",
+          "default_value": "'0'",
+          "reason": "expected_int_default_got_str:'0'"
+        },
+        {
+          "tool": "getlistings",
+          "param": "price_max",
+          "declared_type": "int",
+          "default_value": "'250000'",
+          "reason": "expected_int_default_got_str:'250000'"
+        },
+        {
+          "tool": "getlistings",
+          "param": "limit",
+          "declared_type": "int",
+          "default_value": "'50'",
+          "reason": "expected_int_default_got_str:'50'"
+        }
+      ],
+      "has_tools": [
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 5
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 4
+        }
+      ],
+      "multi_tool_context": [
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 5
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 3
+        }
+      ],
+      "response_matrix_category": [
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "chosen_text_vs_rejected_tool_call"
+        },
+        {
+          "category": "chosen_tool_call_vs_rejected_text"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "chosen_tool_call_vs_rejected_text"
+        },
+        {
+          "category": "chosen_text_vs_rejected_tool_call"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "both_text"
+        }
+      ],
+      "empty_tools_list": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "uppercase_tool_call_tags_normalized": [
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "chosen"
+        }
+      ],
+      "tool_call_block_contains_json_list": [
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        }
+      ],
+      "rejected_tool_call_without_tools_kept": [
+        {
+          "tool": "ufc_fight_night_vettori_vs_cannonier_june_17_2023"
+        },
+        {
+          "tool": "is_a_coordinate_water"
+        },
+        {
+          "tool": "get_railway_period_for_utc_date"
+        },
+        {
+          "tool": "title_get_sound_tracks"
+        },
+        {
+          "tool": "geogrid_seach_with_ranking"
+        },
+        {
+          "tool": "get_company_data_by_linkedin_url"
+        },
+        {
+          "tool": "get_stations_within_1_km"
+        },
+        {
+          "tool": "get_post_comments"
+        },
+        {
+          "tool": "get_by_origin"
+        },
+        {
+          "tool": "v1_recipe"
+        }
+      ],
+      "rejected_undefined_tool_call_kept": [
+        {
+          "tool": "get_search_user"
+        },
+        {
+          "tool": "get_ip_location"
+        },
+        {
+          "tool": "get_order"
+        },
+        {
+          "tool": "view_song_copy"
+        },
+        {
+          "tool": "prematch"
+        },
+        {
+          "tool": "integrate"
+        },
+        {
+          "tool": "timezones"
+        },
+        {
+          "tool": "get_the_forecast"
+        },
+        {
+          "tool": "find_max_subarray_sum"
+        },
+        {
+          "tool": "get_a_specific_item"
+        }
+      ],
+      "bare_collection_array": [
+        {
+          "tool": "count_occurrences",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "split_list",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set1",
+          "type_expr": "set"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set2",
+          "type_expr": "set"
+        },
+        {
+          "tool": "split_list",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set1",
+          "type_expr": "set"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set2",
+          "type_expr": "set"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        }
+      ],
+      "bare_dict_object_schema": [
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        }
+      ],
+      "rejected_schema_or_format_error": [
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        }
+      ],
+      "tool_call_arg_type_mismatch": [
+        {
+          "tool": "v1_planets",
+          "path": "min_mass",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "v1_planets",
+          "path": "max_mass",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "search",
+          "path": "longitude",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "search",
+          "path": "latitude",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "get_stations_within_1_km",
+          "path": "latitude",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "get_stations_within_1_km",
+          "path": "longitude",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "is_a_coordinate_water",
+          "path": "longitude",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "is_a_coordinate_water",
+          "path": "latitude",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "directions_between_2_locations",
+          "path": "start_lon",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "directions_between_2_locations",
+          "path": "start_lat",
+          "expected": "integer",
+          "got": "float"
+        }
+      ],
+      "duplicate_tool_definition_deduped": [
+        {
+          "tool": "search"
+        },
+        {
+          "tool": "search"
+        },
+        {
+          "tool": "artist_albums"
+        },
+        {
+          "tool": "translate"
+        },
+        {
+          "tool": "search"
+        },
+        {
+          "tool": "get_anime_by_id"
+        },
+        {
+          "tool": "artist_albums"
+        },
+        {
+          "tool": "product_offers"
+        },
+        {
+          "tool": "search"
+        },
+        {
+          "tool": "directions_between_2_locations"
+        }
+      ],
+      "tool_call_missing_required_keys": [
+        {
+          "role": "chosen",
+          "tool": "list_titles",
+          "missing_required": [
+            "genres",
+            "limit",
+            "network_ids",
+            "page",
+            "source_ids",
+            "source_types"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "predict_evolution_rate",
+          "missing_required": [
+            "model"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "transactions_feed",
+          "missing_required": [
+            "s_amount_usd"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "stochrsi",
+          "missing_required": [
+            "fast_k_period",
+            "format"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "competitions",
+          "missing_required": [
+            "name"
+          ]
+        },
+        {
+          "role": "rejected",
+          "tool": "gen_image",
+          "missing_required": [
+            "bgimg"
+          ]
+        },
+        {
+          "role": "rejected",
+          "tool": "getimage",
+          "missing_required": [
+            "height",
+            "output",
+            "type",
+            "width"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "property_details",
+          "missing_required": [
+            "address"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "search",
+          "missing_required": [
+            "function"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "getimage",
+          "missing_required": [
+            "height",
+            "output",
+            "width"
+          ]
+        }
+      ],
+      "tool_call_unconstrained_dict_arg": [
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict1",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict2",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict1",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict2",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict1",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict2",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict1",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict2",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict1",
+          "num_keys": 2
+        },
+        {
+          "tool": "merge_dictionaries",
+          "path": "dict2",
+          "num_keys": 2
+        }
+      ],
+      "tool_call_nested_structure_mismatch": [
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[0][0]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[0][1]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[0][4]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[1][0]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[1][3]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[1][4]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[1][5]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[2][1]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[2][2]",
+          "expected": "string",
+          "got": "int"
+        },
+        {
+          "tool": "is_valid_sudoku",
+          "path": "board[2][7]",
+          "expected": "string",
+          "got": "int"
+        }
+      ]
+    }
+  },
+  "validation_loss_subset": {
+    "raw_type_counts": {
+      "str": 1668,
+      "int": 686,
+      "float": 115,
+      "bool": 56,
+      "List[int]": 32,
+      "List[float]": 21,
+      "list": 15,
+      "List[List[int]]": 9,
+      "set": 8,
+      "List": 7,
+      "Dict": 6,
+      "List[Union[int, float]]": 6,
+      "Union[int, float]": 6,
+      "List[str]": 5,
+      "Tuple[float, float]": 3,
+      "List[Tuple[int, int]]": 1,
+      "Tuple[int, int]": 1,
+      "List[List[str]]": 1,
+      "List[Tuple[float, float]]": 1
+    },
+    "mapped_schema_counts": {
+      "string": 1668,
+      "integer": 686,
+      "number": 115,
+      "list_array": 76,
+      "boolean": 56,
+      "bare_list_array": 22,
+      "bare_set_array": 8,
+      "bare_dict_object": 6,
+      "union_anyOf": 6,
+      "tuple_array": 4
+    },
+    "role_sequence_counts": {
+      "user": 450
+    },
+    "response_matrix_counts": {
+      "both_text": 202,
+      "chosen_tool_call_vs_rejected_text": 142,
+      "chosen_text_vs_rejected_tool_call": 106
+    },
+    "arg_validation_summary": {
+      "unknown_argument_keys_non_rejected_flags": 0,
+      "missing_required_keys_non_rejected_flags": 6,
+      "type_mismatches_non_rejected_flags": 9,
+      "nested_structure_mismatches_non_rejected_flags": 0,
+      "unconstrained_dict_args_non_rejected_flags": 0,
+      "blocks_with_json_list": 248,
+      "rejected_undefined_tool_calls_kept": 38,
+      "duplicate_tool_definitions_deduped": 2
+    },
+    "flag_counts": {
+      "role_sequence": 450,
+      "empty_tools_list": 51,
+      "response_matrix_category": 450,
+      "has_tools": 399,
+      "default_type_mismatch": 552,
+      "uppercase_tool_call_tags_normalized": 248,
+      "tool_call_block_contains_json_list": 248,
+      "multi_tool_context": 275,
+      "rejected_undefined_tool_call_kept": 38,
+      "bare_collection_array": 30,
+      "bare_dict_object_schema": 6,
+      "rejected_tool_call_without_tools_kept": 17,
+      "tool_call_arg_type_mismatch": 9,
+      "duplicate_tool_definition_deduped": 2,
+      "tool_call_missing_required_keys": 6
+    },
+    "sample_flagged_cases": {
+      "role_sequence": [
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        },
+        {
+          "seq": "user",
+          "turns": 1
+        }
+      ],
+      "empty_tools_list": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "response_matrix_category": [
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "chosen_tool_call_vs_rejected_text"
+        },
+        {
+          "category": "chosen_tool_call_vs_rejected_text"
+        },
+        {
+          "category": "chosen_text_vs_rejected_tool_call"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "both_text"
+        },
+        {
+          "category": "chosen_tool_call_vs_rejected_text"
+        },
+        {
+          "category": "both_text"
+        }
+      ],
+      "has_tools": [
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 5
+        },
+        {
+          "num_tools": 2
+        }
+      ],
+      "default_type_mismatch": [
+        {
+          "tool": "get_individual_quotes_by_quote_id",
+          "param": "is_id",
+          "declared_type": "int",
+          "default_value": "'4'",
+          "reason": "expected_int_default_got_str:'4'"
+        },
+        {
+          "tool": "tournamentnextmainevents",
+          "param": "page",
+          "declared_type": "int",
+          "default_value": "''",
+          "reason": "expected_int_default_got_str:''"
+        },
+        {
+          "tool": "nearby_arcgis",
+          "param": "lng",
+          "declared_type": "int",
+          "default_value": "'-123.0413988'",
+          "reason": "expected_int_default_got_str:'-123.0413988'"
+        },
+        {
+          "tool": "nearby_arcgis",
+          "param": "lat",
+          "declared_type": "int",
+          "default_value": "'49.2803703'",
+          "reason": "expected_int_default_got_str:'49.2803703'"
+        },
+        {
+          "tool": "nearby_arcgis",
+          "param": "radius",
+          "declared_type": "int",
+          "default_value": "'500'",
+          "reason": "expected_int_default_got_str:'500'"
+        },
+        {
+          "tool": "get_anime_by_id",
+          "param": "is_id",
+          "declared_type": "int",
+          "default_value": "'19'",
+          "reason": "expected_int_default_got_str:'19'"
+        },
+        {
+          "tool": "autocomplete_search",
+          "param": "search_type",
+          "declared_type": "int",
+          "default_value": "'1'",
+          "reason": "expected_int_default_got_str:'1'"
+        },
+        {
+          "tool": "v1_riddles",
+          "param": "limit",
+          "declared_type": "int",
+          "default_value": "''",
+          "reason": "expected_int_default_got_str:''"
+        },
+        {
+          "tool": "series_get_venues",
+          "param": "seriesid",
+          "declared_type": "int",
+          "default_value": "'3718'",
+          "reason": "expected_int_default_got_str:'3718'"
+        },
+        {
+          "tool": "taobao_search_by_keyword",
+          "param": "page",
+          "declared_type": "int",
+          "default_value": "'1'",
+          "reason": "expected_int_default_got_str:'1'"
+        }
+      ],
+      "uppercase_tool_call_tags_normalized": [
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "chosen"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "rejected"
+        },
+        {
+          "role": "rejected"
+        }
+      ],
+      "tool_call_block_contains_json_list": [
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "chosen",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        },
+        {
+          "role": "rejected",
+          "count": 1
+        }
+      ],
+      "multi_tool_context": [
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 5
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 7
+        }
+      ],
+      "rejected_undefined_tool_call_kept": [
+        {
+          "tool": "fixtures_by_date"
+        },
+        {
+          "tool": "webcams_list_category_category_category"
+        },
+        {
+          "tool": "short_ticker"
+        },
+        {
+          "tool": "get_gas_fee_funding_wallets"
+        },
+        {
+          "tool": "getnews"
+        },
+        {
+          "tool": "is_valid_sudoku"
+        },
+        {
+          "tool": "list_titles"
+        },
+        {
+          "tool": "match"
+        },
+        {
+          "tool": "get_10_year_historical_quarterly_prices"
+        },
+        {
+          "tool": "sign_info"
+        }
+      ],
+      "bare_collection_array": [
+        {
+          "tool": "place_safeway_order",
+          "param": "items",
+          "type_expr": "list"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "quantity",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "whole_foods_order",
+          "param": "item_list",
+          "type_expr": "list"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set1",
+          "type_expr": "set"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set2",
+          "type_expr": "set"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "flatten_list",
+          "param": "nested_list",
+          "type_expr": "List"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set1",
+          "type_expr": "set"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set2",
+          "type_expr": "set"
+        }
+      ],
+      "bare_dict_object_schema": [
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        }
+      ],
+      "rejected_tool_call_without_tools_kept": [
+        {
+          "tool": "getrandomuser"
+        },
+        {
+          "tool": "linear_regression_prediction"
+        },
+        {
+          "tool": "planet_vector_tiles"
+        },
+        {
+          "tool": "get_analysis"
+        },
+        {
+          "tool": "screenshot_endpoint"
+        },
+        {
+          "tool": "video_comments"
+        },
+        {
+          "tool": "title_get_parental_guide"
+        },
+        {
+          "tool": "get_company_data_by_linkedin_url"
+        },
+        {
+          "tool": "players_photo"
+        },
+        {
+          "tool": "city_list"
+        }
+      ],
+      "tool_call_arg_type_mismatch": [
+        {
+          "tool": "timezone",
+          "path": "lng",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "timezone",
+          "path": "lat",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "extract",
+          "path": "country",
+          "expected": "string",
+          "got": "NoneType"
+        },
+        {
+          "tool": "directions_between_2_locations",
+          "path": "start_lat",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "directions_between_2_locations",
+          "path": "end_lon",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "directions_between_2_locations",
+          "path": "start_lon",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "directions_between_2_locations",
+          "path": "end_lat",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "v1_reversegeocoding",
+          "path": "lat",
+          "expected": "integer",
+          "got": "float"
+        },
+        {
+          "tool": "v1_reversegeocoding",
+          "path": "lon",
+          "expected": "integer",
+          "got": "float"
+        }
+      ],
+      "duplicate_tool_definition_deduped": [
+        {
+          "tool": "measure_distance"
+        },
+        {
+          "tool": "measure_distance"
+        }
+      ],
+      "tool_call_missing_required_keys": [
+        {
+          "role": "chosen",
+          "tool": "latest_sold",
+          "missing_required": [
+            "page"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "chi_square_independence_test",
+          "missing_required": [
+            "contingency_table"
+          ]
+        },
+        {
+          "role": "rejected",
+          "tool": "web_exchanges",
+          "missing_required": [
+            "filter_zero_volume"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "get_cigar_average_length",
+          "missing_required": [
+            "brandid"
+          ]
+        },
+        {
+          "role": "rejected",
+          "tool": "advanced_chart",
+          "missing_required": [
+            "height",
+            "interval",
+            "studies",
+            "theme",
+            "width"
+          ]
+        },
+        {
+          "role": "chosen",
+          "tool": "list_titles",
+          "missing_required": [
+            "genres",
+            "limit",
+            "page",
+            "regions",
+            "release_date_end",
+            "source_ids",
+            "source_types",
+            "types"
+          ]
+        }
+      ]
+    }
+  }
+}

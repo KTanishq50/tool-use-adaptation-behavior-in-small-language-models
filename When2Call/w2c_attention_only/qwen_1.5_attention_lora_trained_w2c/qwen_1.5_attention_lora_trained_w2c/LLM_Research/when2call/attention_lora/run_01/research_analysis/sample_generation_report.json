@@ -1,0 +1,34 @@
+[
+  {
+    "step": 250,
+    "epoch": 0.2826,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To proceed, I'll need the specific Vimeo username you're interested in checking. Could you please provide it?<|im_end|>"
+  },
+  {
+    "step": 500,
+    "epoch": 0.5651,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To check if the Vimeo username is available, I'll need the specific username you're interested in. Could you please provide it?<|im_end|>"
+  },
+  {
+    "step": 750,
+    "epoch": 0.8477,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To check if the username is available, could you please provide me with the specific username you're interested in?<|im_end|>"
+  },
+  {
+    "step": 885,
+    "epoch": 1.0,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To check if the username is available, could you please provide me with the specific username you're interested in?<|im_end|>"
+  }
+]

@@ -1,0 +1,880 @@
+{
+  "split_manifest": {
+    "current_source_candidate": "hf://nvidia/When2Call",
+    "dataset_config": "train_sft",
+    "actual_loaded_split_source": "newly_created:/kaggle/working/LLM_Research/when2call/shared_train_val_split",
+    "original_split_source": "hf://nvidia/When2Call (config=train_sft)",
+    "original_split_seed": 42,
+    "original_val_split_ratio": 0.05,
+    "current_run_seed": 42,
+    "current_run_val_split_ratio": 0.05,
+    "baseline_fingerprint_checked_against": null,
+    "raw_train_rows": 14250,
+    "raw_val_rows": 750,
+    "train_split_fingerprint": "10ddf46dce3384094adfd0299374c09f12099a22f1491f8ee2110cd781d0db4a",
+    "val_split_fingerprint": "506f3d9e8c4664e884c4da0b28ad227350835a2f6b28189cb45c97ccff7bceb4",
+    "combined_split_fingerprint": "0e4178bb71cff214d8301f093cc6180b2420f4a1c0a761b09488ee78a6577a5b"
+  },
+  "supervision_policy": "final_assistant_turn_only",
+  "allow_multi_assistant_turns": false,
+  "train": {
+    "raw_type_counts": {
+      "str": 48612,
+      "int": 20414,
+      "float": 3776,
+      "bool": 1853,
+      "List[int]": 1162,
+      "List[float]": 978,
+      "list": 604,
+      "List": 281,
+      "List[str]": 244,
+      "Dict": 168,
+      "List[List[int]]": 157,
+      "set": 144,
+      "Tuple[float, float]": 125,
+      "List[List[float]]": 88,
+      "List[Union[int, float]]": 76,
+      "Union[int, float]": 76,
+      "List[List[str]]": 66,
+      "Callable[[float], float]": 43,
+      "List[Tuple[float, float]]": 43,
+      "List[Tuple[int, int]]": 21,
+      "Tuple[int, int]": 21,
+      "str, default 'London'": 2
+    },
+    "mapped_schema_counts": {
+      "string": 48612,
+      "integer": 20414,
+      "number": 3776,
+      "list_array": 2835,
+      "boolean": 1853,
+      "bare_list_array": 885,
+      "bare_dict_object": 168,
+      "tuple_array": 146,
+      "bare_set_array": 144,
+      "union_anyOf": 76
+    },
+    "role_sequence_counts": {
+      "user->assistant": 14250
+    },
+    "response_matrix_counts": {
+      "text_with_tools": 12052,
+      "text_without_tools": 2106
+    },
+    "arg_validation_summary": {
+      "unknown_argument_keys_non_rejected_flags": 0,
+      "missing_required_keys_non_rejected_flags": 0,
+      "type_mismatches_non_rejected_flags": 0,
+      "nested_structure_mismatches_non_rejected_flags": 0,
+      "unconstrained_dict_args_non_rejected_flags": 0,
+      "blocks_with_json_list": 0
+    },
+    "flag_counts": {
+      "role_sequence": 14250,
+      "default_type_mismatch": 15230,
+      "has_tools": 12052,
+      "multi_tool_context": 8737,
+      "response_matrix_category": 14158,
+      "empty_tools_list": 2106,
+      "rejected_duplicate_tool_definition": 47,
+      "bare_collection_array": 1029,
+      "rejected_schema_or_format_error": 45,
+      "bare_dict_object_schema": 168
+    },
+    "sample_flagged_cases": {
+      "role_sequence": [
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        }
+      ],
+      "default_type_mismatch": [
+        {
+          "tool": "getpeople",
+          "param": "page",
+          "declared_type": "int",
+          "default_value": "'1'",
+          "reason": "expected_int_default_got_str:'1'"
+        },
+        {
+          "tool": "walk_transit_and_bike_score",
+          "param": "zpid",
+          "declared_type": "int",
+          "default_value": "'20485700'",
+          "reason": "expected_int_default_got_str:'20485700'"
+        },
+        {
+          "tool": "get_individual_quotes_by_quote_id",
+          "param": "is_id",
+          "declared_type": "int",
+          "default_value": "'4'",
+          "reason": "expected_int_default_got_str:'4'"
+        },
+        {
+          "tool": "comment_list",
+          "param": "aweme_id",
+          "declared_type": "int",
+          "default_value": "'7178094165614464282'",
+          "reason": "expected_int_default_got_str:'7178094165614464282'"
+        },
+        {
+          "tool": "comment_list",
+          "param": "cursor",
+          "declared_type": "int",
+          "default_value": "'0'",
+          "reason": "expected_int_default_got_str:'0'"
+        },
+        {
+          "tool": "comment_list",
+          "param": "count",
+          "declared_type": "int",
+          "default_value": "'20'",
+          "reason": "expected_int_default_got_str:'20'"
+        },
+        {
+          "tool": "playlist_posts",
+          "param": "offset",
+          "declared_type": "int",
+          "default_value": "'0'",
+          "reason": "expected_int_default_got_str:'0'"
+        },
+        {
+          "tool": "chi_square_independence_test",
+          "param": "contingency_table",
+          "declared_type": "List[List[int]]",
+          "default_value": "0.05",
+          "reason": "expected_list_default_got_float:0.05"
+        },
+        {
+          "tool": "fetch_by_type_and_region",
+          "param": "limit",
+          "declared_type": "int",
+          "default_value": "'5'",
+          "reason": "expected_int_default_got_str:'5'"
+        },
+        {
+          "tool": "get_hillshading_tile",
+          "param": "x",
+          "declared_type": "int",
+          "default_value": "'756'",
+          "reason": "expected_int_default_got_str:'756'"
+        }
+      ],
+      "has_tools": [
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 6
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        }
+      ],
+      "multi_tool_context": [
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 6
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 4
+        }
+      ],
+      "response_matrix_category": [
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_without_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        }
+      ],
+      "empty_tools_list": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "rejected_duplicate_tool_definition": [
+        {
+          "reason": "Duplicate tool definition for 'search'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'search'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'menudetails'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'fixtures'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'search'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'auto_complete'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'measure_distance'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'fixtures'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'retrieve_response'",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Duplicate tool definition for 'get_anime_by_id'",
+          "raw_has_tools": true
+        }
+      ],
+      "bare_collection_array": [
+        {
+          "tool": "place_safeway_order",
+          "param": "items",
+          "type_expr": "list"
+        },
+        {
+          "tool": "place_safeway_order",
+          "param": "quantity",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "remove_duplicates",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set1",
+          "type_expr": "set"
+        },
+        {
+          "tool": "is_subset",
+          "param": "set2",
+          "type_expr": "set"
+        },
+        {
+          "tool": "create_histogram",
+          "param": "data",
+          "type_expr": "list"
+        },
+        {
+          "tool": "whole_foods_order",
+          "param": "item_list",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        }
+      ],
+      "rejected_schema_or_format_error": [
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unrecognized type \"str, default 'London'\" in v1_worldtime.city",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        }
+      ],
+      "bare_dict_object_schema": [
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        }
+      ]
+    }
+  },
+  "validation_loss_subset": {
+    "raw_type_counts": {
+      "str": 2447,
+      "int": 1083,
+      "float": 214,
+      "bool": 141,
+      "List[int]": 78,
+      "List[float]": 55,
+      "list": 22,
+      "List": 18,
+      "List[List[int]]": 11,
+      "List[str]": 9,
+      "Tuple[float, float]": 9,
+      "set": 8,
+      "List[List[float]]": 6,
+      "Callable[[float], float]": 5,
+      "Dict": 4,
+      "List[Tuple[float, float]]": 3,
+      "List[Union[int, float]]": 2,
+      "Union[int, float]": 2,
+      "List[Tuple[int, int]]": 1,
+      "Tuple[int, int]": 1,
+      "List[List[str]]": 1
+    },
+    "mapped_schema_counts": {
+      "string": 2447,
+      "integer": 1083,
+      "number": 214,
+      "list_array": 166,
+      "boolean": 141,
+      "bare_list_array": 40,
+      "tuple_array": 10,
+      "bare_set_array": 8,
+      "bare_dict_object": 4,
+      "union_anyOf": 2
+    },
+    "role_sequence_counts": {
+      "user->assistant": 750
+    },
+    "response_matrix_counts": {
+      "text_with_tools": 628,
+      "text_without_tools": 117
+    },
+    "arg_validation_summary": {
+      "unknown_argument_keys_non_rejected_flags": 0,
+      "missing_required_keys_non_rejected_flags": 0,
+      "type_mismatches_non_rejected_flags": 0,
+      "nested_structure_mismatches_non_rejected_flags": 0,
+      "unconstrained_dict_args_non_rejected_flags": 0,
+      "blocks_with_json_list": 0
+    },
+    "flag_counts": {
+      "role_sequence": 750,
+      "has_tools": 628,
+      "response_matrix_category": 745,
+      "default_type_mismatch": 828,
+      "multi_tool_context": 450,
+      "empty_tools_list": 117,
+      "bare_collection_array": 48,
+      "bare_dict_object_schema": 4,
+      "rejected_schema_or_format_error": 5
+    },
+    "sample_flagged_cases": {
+      "role_sequence": [
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        },
+        {
+          "seq": "user->assistant",
+          "turns": 2
+        }
+      ],
+      "has_tools": [
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 1
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 5
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 6
+        }
+      ],
+      "response_matrix_category": [
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        },
+        {
+          "category": "text_with_tools"
+        }
+      ],
+      "default_type_mismatch": [
+        {
+          "tool": "project_investment_growth",
+          "param": "principal",
+          "declared_type": "float",
+          "default_value": "True",
+          "reason": "expected_number_default_got_bool:True"
+        },
+        {
+          "tool": "project_investment_growth",
+          "param": "annual_addition",
+          "declared_type": "float",
+          "default_value": "True",
+          "reason": "expected_number_default_got_bool:True"
+        },
+        {
+          "tool": "get_product",
+          "param": "is_id",
+          "declared_type": "int",
+          "default_value": "''",
+          "reason": "expected_int_default_got_str:''"
+        },
+        {
+          "tool": "getpetbyid",
+          "param": "petid",
+          "declared_type": "int",
+          "default_value": "''",
+          "reason": "expected_int_default_got_str:''"
+        },
+        {
+          "tool": "cell_density",
+          "param": "dilution",
+          "declared_type": "int",
+          "default_value": "1000000000.0",
+          "reason": "expected_int_default_got_float:1000000000.0"
+        },
+        {
+          "tool": "calculate_electric_field",
+          "param": "charge",
+          "declared_type": "int",
+          "default_value": "8.854e-12",
+          "reason": "expected_int_default_got_float:8.854e-12"
+        },
+        {
+          "tool": "calculate_electric_field",
+          "param": "distance",
+          "declared_type": "int",
+          "default_value": "8.854e-12",
+          "reason": "expected_int_default_got_float:8.854e-12"
+        },
+        {
+          "tool": "gen_image",
+          "param": "rmber",
+          "declared_type": "bool",
+          "default_value": "'1'",
+          "reason": "expected_bool_default_got_str:'1'"
+        },
+        {
+          "tool": "mlem_id",
+          "param": "mlemid",
+          "declared_type": "int",
+          "default_value": "''",
+          "reason": "expected_int_default_got_str:''"
+        },
+        {
+          "tool": "search",
+          "param": "size",
+          "declared_type": "int",
+          "default_value": "'64'",
+          "reason": "expected_int_default_got_str:'64'"
+        }
+      ],
+      "multi_tool_context": [
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 5
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 2
+        },
+        {
+          "num_tools": 6
+        },
+        {
+          "num_tools": 3
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 4
+        },
+        {
+          "num_tools": 4
+        }
+      ],
+      "empty_tools_list": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "bare_collection_array": [
+        {
+          "tool": "create_histogram",
+          "param": "data",
+          "type_expr": "list"
+        },
+        {
+          "tool": "create_histogram",
+          "param": "data",
+          "type_expr": "list"
+        },
+        {
+          "tool": "split_list",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "count_occurrences",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "flatten_list",
+          "param": "nested_list",
+          "type_expr": "List"
+        },
+        {
+          "tool": "split_list",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "count_occurrences",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "count_occurrences",
+          "param": "lst",
+          "type_expr": "List"
+        },
+        {
+          "tool": "flatten_list",
+          "param": "nested_list",
+          "type_expr": "List"
+        },
+        {
+          "tool": "simulate_query_database",
+          "param": "conditions",
+          "type_expr": "list"
+        }
+      ],
+      "bare_dict_object_schema": [
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict1",
+          "type_expr": "Dict"
+        },
+        {
+          "tool": "merge_dictionaries",
+          "param": "dict2",
+          "type_expr": "Dict"
+        }
+      ],
+      "rejected_schema_or_format_error": [
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        },
+        {
+          "reason": "Unsupported Callable type in numerical_derivative.function: Callable[[float], float]",
+          "raw_has_tools": true
+        }
+      ]
+    }
+  }
+}

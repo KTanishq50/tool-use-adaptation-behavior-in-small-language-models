@@ -1,0 +1,169 @@
+{
+  "experiment": "When2Call All-Linear LoRA",
+  "run_directory": "/content/drive/MyDrive/LLM_Research/qwen_1.5_all_linear_lora_trained_w2c/LLM_Research/when2call/all_linear_lora/run_01",
+  "training_records": 35,
+  "gradient_records": 35,
+  "evaluation_records": 4,
+  "generation_records": 4,
+  "training_step_range": [
+    25.0,
+    875.0
+  ],
+  "evaluation_steps": [
+    250,
+    500,
+    750,
+    885
+  ],
+  "malformed_records": {
+    "trainer": 0,
+    "gradients": 0,
+    "evaluation": 0,
+    "generations": 0
+  },
+  "missing_projection_gradient_columns": [],
+  "missing_projection_weight_columns": [],
+  "gradient_timing_state": [],
+  "gradient_log_consistency": {
+    "shared_steps": 35,
+    "comparisons": {
+      "trainer_logged_grad_norm": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_q_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_k_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_v_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_o_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_gate_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_up_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_down_proj_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_lora_A_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      },
+      "timing_unverified_lora_B_mean_tensor_grad_l2": {
+        "compared_steps": 35,
+        "max_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0
+      }
+    }
+  },
+  "statistics": {
+    "loss": {
+      "first": 1.3130705261230469,
+      "last": 0.3054848861694336,
+      "minimum": 0.3030722999572754,
+      "maximum": 1.3130705261230469,
+      "mean": 0.3884697211129325,
+      "median": 0.3462980270385742
+    },
+    "grad_norm": {
+      "first": 1.243121862411499,
+      "last": 0.6083678007125854,
+      "minimum": 0.5823049545288086,
+      "maximum": 1.243121862411499,
+      "mean": 0.7231712681906564,
+      "median": 0.7081823348999023
+    },
+    "trainer_logged_grad_norm": {
+      "first": 1.243121862411499,
+      "last": 0.6083678007125854,
+      "minimum": 0.5823049545288086,
+      "maximum": 1.243121862411499,
+      "mean": 0.7231712681906564,
+      "median": 0.7081823348999023
+    },
+    "learning_rate": {
+      "first": 0.00010666666666666667,
+      "last": 8.461264936093783e-08,
+      "minimum": 8.461264936093783e-08,
+      "maximum": 0.00019998881018102737,
+      "mean": 0.00010099060489909602,
+      "median": 0.00010598041539450343
+    },
+    "entropy": {
+      "first": 0.8397293078899384,
+      "last": 0.31736882984638215,
+      "minimum": 0.303637355864048,
+      "maximum": 0.8397293078899384,
+      "mean": 0.37401729120526994,
+      "median": 0.34341422632336616
+    },
+    "mean_token_accuracy": {
+      "first": 0.6952259558439254,
+      "last": 0.8897462725639343,
+      "minimum": 0.6952259558439254,
+      "maximum": 0.894632670879364,
+      "mean": 0.8683650118453161,
+      "median": 0.8770528262853623
+    },
+    "peak_vram_gb": {
+      "first": 4.99,
+      "last": 5.645,
+      "minimum": 4.99,
+      "maximum": 5.645,
+      "mean": 5.473942857142857,
+      "median": 5.507
+    },
+    "timing_unverified_lora_A_mean_tensor_grad_l2": {
+      "first": 0.004638370630884904,
+      "last": 0.015636765152520063,
+      "minimum": 0.004638370630884904,
+      "maximum": 0.01671867143167943,
+      "mean": 0.014124650150518484,
+      "median": 0.014951766821536787
+    },
+    "timing_unverified_lora_B_mean_tensor_grad_l2": {
+      "first": 0.058604053386430044,
+      "last": 0.042465807954894796,
+      "minimum": 0.040377418819852934,
+      "maximum": 0.06108723257943912,
+      "mean": 0.04452218781043599,
+      "median": 0.04247259313459223
+    },
+    "lora_B_to_A_gradient_ratio": {
+      "first": 12.634620656704532,
+      "last": 2.715766818819997,
+      "minimum": 2.696391674452621,
+      "maximum": 12.634620656704532,
+      "mean": 3.451711348706732,
+      "median": 2.7548790012061564
+    }
+  },
+  "best_validation_checkpoint": {
+    "step": 885.0,
+    "eval_loss": 0.3165190815925598,
+    "eval_ppl": 1.3723
+  }
+}

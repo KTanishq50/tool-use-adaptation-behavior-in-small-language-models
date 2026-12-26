@@ -1,0 +1,12 @@
+{
+  "evaluation_observations": 3,
+  "evaluation_steps": [
+    250,
+    500,
+    533
+  ],
+  "visualization_decision": "Numerical tables used instead of evaluation curves, individual adapter norm plots, or heatmaps.",
+  "reason": "Only three evaluation checkpoints are available. Connecting or interpolating these measurements into continuous-looking plots would overstate temporal resolution.",
+  "adapter_norm_interpretation": "These are mean adapter tensor weight norms at evaluation checkpoints. They are not parameter displacement from initialization, update magnitude, or optimizer-step trajectories.",
+  "generalization_gap_interpretation": "Validation loss minus interpolated training loss at evaluation steps within the logged training-step range. No extrapolation."
+}

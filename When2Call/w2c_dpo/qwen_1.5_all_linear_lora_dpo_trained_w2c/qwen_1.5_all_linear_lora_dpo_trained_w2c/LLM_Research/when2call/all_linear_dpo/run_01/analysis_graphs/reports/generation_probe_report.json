@@ -1,0 +1,26 @@
+[
+  {
+    "step": 250,
+    "epoch": 0.4696,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To provide you with the quote text, I'll need the ID of the quote. Could you please provide me with the is_id?<|im_end|>"
+  },
+  {
+    "step": 500,
+    "epoch": 0.9392,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To provide you with the quote text, I'll need the ID of the quote. Could you please provide me with the is_id?<|im_end|>"
+  },
+  {
+    "step": 533,
+    "epoch": 1.0,
+    "hit_eos": true,
+    "probe_first_call_json_valid": null,
+    "probe_note": "Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.",
+    "sample_generation": "To provide you with the quote text, I'll need the ID of the quote. Could you please provide me with the is_id?<|im_end|>"
+  }
+]

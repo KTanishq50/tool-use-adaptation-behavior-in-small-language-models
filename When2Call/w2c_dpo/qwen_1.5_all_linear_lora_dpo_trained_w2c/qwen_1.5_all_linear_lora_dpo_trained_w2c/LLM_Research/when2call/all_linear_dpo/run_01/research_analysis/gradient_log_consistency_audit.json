@@ -1,0 +1,29 @@
+{
+  "trainer_records": 21,
+  "gradient_records": 21,
+  "common_steps": 21,
+  "compared_columns": [
+    "trainer_logged_grad_norm",
+    "timing_unverified_lora_A_mean_tensor_grad_l2",
+    "timing_unverified_lora_B_mean_tensor_grad_l2",
+    "timing_unverified_q_proj_mean_tensor_grad_l2",
+    "timing_unverified_k_proj_mean_tensor_grad_l2",
+    "timing_unverified_v_proj_mean_tensor_grad_l2",
+    "timing_unverified_o_proj_mean_tensor_grad_l2",
+    "timing_unverified_gate_proj_mean_tensor_grad_l2",
+    "timing_unverified_up_proj_mean_tensor_grad_l2",
+    "timing_unverified_down_proj_mean_tensor_grad_l2"
+  ],
+  "maximum_absolute_difference": {
+    "trainer_logged_grad_norm": 0.0,
+    "timing_unverified_lora_A_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_lora_B_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_q_proj_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_k_proj_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_v_proj_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_o_proj_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_gate_proj_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_up_proj_mean_tensor_grad_l2": 0.0,
+    "timing_unverified_down_proj_mean_tensor_grad_l2": 0.0
+  }
+}

@@ -1,0 +1,5 @@
+step,epoch,probe_note,hit_eos,probe_first_call_json_valid,sample_generation
+250,0.2826,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To proceed, I'll need the specific Vimeo username you're interested in checking. Could you please provide it?<|im_end|>"
+500,0.5651,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To proceed, could you please provide me with the specific Vimeo username you'd like me to check for availability?<|im_end|>"
+750,0.8477,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To help you with that, could you please provide me with the specific username you're interested in checking?<|im_end|>"
+885,1.0,Format/JSON smoke check on a filtered tool-bearing validation example; not tool-calling accuracy.,True,,"To check if a specific username is available on Vimeo, could you please provide me with that username?<|im_end|>"

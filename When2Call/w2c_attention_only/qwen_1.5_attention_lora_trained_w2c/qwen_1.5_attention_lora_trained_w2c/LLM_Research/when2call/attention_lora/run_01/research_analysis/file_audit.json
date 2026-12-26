@@ -1,0 +1,30 @@
+{
+  "trainer": {
+    "file": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained_w2c/LLM_Research/when2call/attention_lora/run_01/logs/trainer_metrics.jsonl",
+    "valid_records": 35,
+    "malformed_records": 0,
+    "duplicate_step_records": 0,
+    "malformed_details": []
+  },
+  "gradients": {
+    "file": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained_w2c/LLM_Research/when2call/attention_lora/run_01/logs/step_gradients.jsonl",
+    "valid_records": 35,
+    "malformed_records": 0,
+    "duplicate_step_records": 0,
+    "malformed_details": []
+  },
+  "evaluation": {
+    "file": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained_w2c/LLM_Research/when2call/attention_lora/run_01/logs/eval_diagnostics.jsonl",
+    "valid_records": 4,
+    "malformed_records": 0,
+    "duplicate_step_records": 0,
+    "malformed_details": []
+  },
+  "generations": {
+    "file": "/content/drive/MyDrive/LLM_Research/qwen_1.5_attention_lora_trained_w2c/LLM_Research/when2call/attention_lora/run_01/logs/sample_generations.jsonl",
+    "valid_records": 4,
+    "malformed_records": 0,
+    "duplicate_step_records": 0,
+    "malformed_details": []
+  }
+}
