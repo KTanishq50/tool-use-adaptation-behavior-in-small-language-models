@@ -12,8 +12,6 @@ There is a growing trend of deploying Small Language Models (SLMs) for low-laten
 
 Selecting a tool is only the first step. When an SLM picks the correct tool but outputs a faulty structure, it acts merely as a **decision model** (or semantic router) rather than an executable agent.
 
-#### Key Findings from Benchmarking
-
 * **The Execution Gap (Salesforce xLAM):** using the Salesforce xLAM dataset—where the model must generate the full tool schema with accurately populated parameters—confirmed that tool selection is rarely the bottleneck. Instead, the primary failure modes are **strict schema adherence** and **accurate parameter filling**, without which the tool call cannot execute.
 * **The Behavioral Gap (NVIDIA When2Call):** Benchmarking on When2Call highlights a second major limitation: SLMs exhibit a strong bias toward triggering a tool whenever tools are provided. They lack the reasoning discipline to withhold a call, abstain, or ask clarifying questions when required parameters are missing or tools are insufficient.
 
