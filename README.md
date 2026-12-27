@@ -36,10 +36,11 @@ Each configuration was trained once. No adapter was evaluated on the other datas
 
 ## Model and datasets
 
-• xLAM Scope: Benchmarks schema adherence and non-sequential multi-tool calling, focusing on the structural quality of the output rather than tool selection.
-• xLAM Limitation: Lacks negative examples (cases where tools are provided but shouldn't be called), making it unable to test if a model knows when not to trigger a tool.
-• When2Call Scope: Evaluates whether an LLM knows when to call a tool versus when to answer directly, ask for missing parameters, or abstain due to missing/broken tools.
-• Key Finding: Benchmarking on When2Call reveals that Small Language Models (SLMs) heavily favor calling any provided tool and struggle to withhold calls when information is incomplete.
+- **xLAM Scope:** Benchmarks schema adherence and non-sequential multi-tool calling, focusing on the structural quality of the output rather than tool selection.
+- **xLAM Limitation:** Lacks negative examples (cases where tools are provided but shouldn't be called), making it unable to test if a model knows when *not* to trigger a tool.
+- **When2Call Scope:** Evaluates whether an LLM knows when to call a tool versus when to answer directly, ask for missing parameters, or abstain due to missing/broken tools.
+- **Key Finding:** Benchmarking on When2Call reveals that Small Language Models (SLMs) heavily favor calling any provided tool and struggle to withhold calls when information is incomplete.
+
 
 **Base model:** [`Qwen/Qwen2.5-1.5B-Instruct`](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct). "Base" below means this model without an adapter.
 
