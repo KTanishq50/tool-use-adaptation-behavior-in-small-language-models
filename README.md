@@ -1,5 +1,7 @@
 # Tool-Use Adaptation in a Small Language Model: LoRA Coverage, SFT and DPO
 
+<img width="707" height="497" alt="image" src="https://github.com/user-attachments/assets/dbf294bc-8a79-4a40-a992-511ad1079c30" />
+
 Five fine-tuning experiments on **Qwen2.5-1.5B-Instruct** that study how LoRA target-module coverage and training supervision change tool-use behaviour, measured with stage-wise tool-call scoring, forced-choice selection and LLM-judged generation.
 
 ## Overview
@@ -53,7 +55,8 @@ The composition of the When2Call targets matters for interpreting E3 to E5:
 
 The SFT validation set also recorded no tool-call responses. "Tools offered" means tool definitions were in the prompt, not that the target was a call.
 
-[GRAPH PLACEHOLDER: Response types in SFT and preference training data]
+<img width="860" height="302" alt="image" src="https://github.com/user-attachments/assets/fcf339a5-3701-4950-bd94-b9ef8c389f9e" />
+
 
 [Source: Consolidated Research Findings PDF, page 8, Figure 5: "Response types present in each training stage"]
 
@@ -95,7 +98,8 @@ The When2Call gold classes are *tool call*, *request for information* and *canno
 | + argument types | 80.37% | 87.25% | 88.30% |
 | **Exact match** | **70.55%** | **78.42%** | **79.82%** |
 
-[GRAPH PLACEHOLDER: Stage-wise tool-calling performance on xLAM]
+<img width="931" height="458" alt="image" src="https://github.com/user-attachments/assets/9187550d-2e3d-4dfe-8070-fd1e70db9af0" />
+
 
 [Source: Consolidated Research Findings PDF, page 4, Figure 1: "Tool-calling pipeline performance on xLAM"]
 
@@ -134,7 +138,8 @@ Counting each item at the first stage it fails, E1 gains 472 exact matches over 
 
 These are net counts. They do not show what the model learned or whether the same items stayed affected.
 
-[GRAPH PLACEHOLDER: Change in argument-error categories after fine-tuning]
+<img width="885" height="562" alt="image" src="https://github.com/user-attachments/assets/c38f6205-7062-4407-b465-e3c84e2145c9" />
+
 
 [Source: Consolidated Research Findings PDF, page 5, Figure 2: "Which argument errors fine-tuning reduces"]
 
@@ -151,7 +156,8 @@ E1's adapter is 0.28% of the base model's size and E2's is 1.20%. E1 gains 472 i
 
 Of E2's 1,211 failures, 1,131 (93.4%) are also E1 failures. About 261 shared failures would be expected if the two sets were unrelated. The net difference is +1.40 points (95% CI 0.89 to 1.91; exact McNemar p = 8.1 × 10⁻⁸). This covers test-item sampling for these two adapters, not variation between training seeds. The reason for the shared failures is not established.
 
-[GRAPH PLACEHOLDER: Paired outcomes of attention-only and all-linear adapters]
+<img width="931" height="422" alt="image" src="https://github.com/user-attachments/assets/48c0a0a8-7ac7-4e73-b4f5-8210e2cd5731" />
+
 
 [Source: Consolidated Research Findings PDF, page 6, Figure 3: "Paired outcomes of attention-only and all-linear adapters"]
 
@@ -164,7 +170,8 @@ Of E2's 1,211 failures, 1,131 (93.4%) are also E1 failures. About 261 shared fai
 
 Final attention weight-norm statistics are also lower in all four projections on both datasets. These are recorded diagnostics: the gradient capture point relative to clipping was not verified. They do not measure functional importance and do not show that MLP adapters take over the role of attention adapters.
 
-[GRAPH PLACEHOLDER: Attention-adapter gradient ratios with and without MLP adapters]
+<img width="922" height="411" alt="image" src="https://github.com/user-attachments/assets/a1c2b6b7-3b19-44d2-b935-9176ca5c88d7" />
+
 
 [Source: Consolidated Research Findings PDF, page 20, Figure 16: "Attention-adapter gradients with and without MLP adapters"]
 
@@ -179,7 +186,8 @@ Final attention weight-norm statistics are also lower in all four projections on
 
 The SFT data contained no tool-call targets, but no run varied the data, so the experiments do not isolate that as the cause.
 
-[GRAPH PLACEHOLDER: Call and no-call decisions across Base, SFT and DPO]
+<img width="942" height="512" alt="image" src="https://github.com/user-attachments/assets/d12f8d77-6cbc-43a6-8682-1e6f2b3e2ee9" />
+
 
 [Source: Consolidated Research Findings PDF, page 10, Figure 7: "Decomposing decisions: whether to call, and which non-call to make"]
 
@@ -207,7 +215,8 @@ Because the SFT validation set had no call targets, validation loss could not me
 
 The two evaluations use different items and the judge was not validated, so the reason they differ is unknown.
 
-[GRAPH PLACEHOLDER: Forced-choice recall against judged generation]
+<img width="955" height="431" alt="image" src="https://github.com/user-attachments/assets/e2a2babd-f9c9-4b0e-8474-bd91d6797033" />
+
 
 [Source: Consolidated Research Findings PDF, page 13, Figure 10: "Forced-choice recall against judged generation"]
 
@@ -217,9 +226,8 @@ The two evaluations use different items and the judge was not validated, so the 
 .
 ├── xLAM/        # E1, E2: code, adapters, logs, analysis
 ├── When2Call/   # E3, E4, E5: code, adapters, logs, analysis
-├── graphs/      # experiment-specific and cross-experiment figures
 ├── research/    # consolidated findings, methodology, evidence tables
-└── supporting files: configurations, dependencies, documentation
+
 ```
 
 ## Reproducing and inspecting the experiments
