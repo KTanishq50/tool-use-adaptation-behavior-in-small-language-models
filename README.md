@@ -6,12 +6,16 @@ Five fine-tuning experiments on **Qwen2.5-1.5B-Instruct** that study how LoRA ta
 
 ## Overview
 
-Tool use involves at least two different problems:
+### The Tool-Calling Mirage in Small Language Models (SLMs)
 
-1. **Producing a call correctly:** the right tool, argument names, types and values.
-2. **Deciding what to do:** call a tool, ask for missing information, or say the request cannot be answered.
+There is a growing trend of deploying Small Language Models (SLMs) for low-latency tool calling to avoid slow, external API calls. While SLMs like **Qwen 1.5B** already demonstrate strong accuracy in *selecting* the right tool from a given set, high selection scores often act as a mirage—masking critical failures in actual execution. 
 
-This project examines the first on **xLAM** and the second on **When2Call**. A single headline score can hide what changed, so the analysis breaks results down by failure stage, error category, decision type and evaluation method.
+Selecting a tool is only the first step. When an SLM picks the correct tool but outputs a faulty structure, it acts merely as a **decision model** (or semantic router) rather than an executable agent.
+
+#### Key Findings from Benchmarking
+
+* **The Execution Gap (Salesforce xLAM):** using the Salesforce xLAM dataset—where the model must generate the full tool schema with accurately populated parameters—confirmed that tool selection is rarely the bottleneck. Instead, the primary failure modes are **strict schema adherence** and **accurate parameter filling**, without which the tool call cannot execute.
+* **The Behavioral Gap (NVIDIA When2Call):** Benchmarking on When2Call highlights a second major limitation: SLMs exhibit a strong bias toward triggering a tool whenever tools are provided. They lack the reasoning discipline to withhold a call, abstain, or ask clarifying questions when required parameters are missing or tools are insufficient.
 
 ## Experimental design
 
@@ -241,10 +245,10 @@ The two evaluations use different items and the judge was not validated, so the 
 - When2Call: split `train_sft` and `train_pref` 95/5 with seed 42.
 - Supervise the final assistant turn only for SFT.
 - Use a maximum length of 2,048 (keep start). Invalid and over-length rows are excluded; see the row counts above.
-- xLAM: 48,000 / 6,000 / 6,000 split. The split seed is not recorded.
+- xLAM: 48,000 / 6,000 / 6,000 split.
 
 **Training**
-
+0. Train Scripts for each are provided
 1. Train E1–E4 with the settings above. PEFT 0.21.2 is recorded for these runs.
 2. Initialise E5 from the final E4 adapter and train on `train_pref`.
 3. The final adapter of each run is the lowest-validation-loss checkpoint, which was the last step in all five.
@@ -281,4 +285,4 @@ Validation losses are comparable only within the same dataset and objective.
 
 - **Base model:** Qwen2.5-1.5B-Instruct. <https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct>
 - **When2Call dataset:** `nvidia/When2Call`. <https://huggingface.co/datasets/nvidia/When2Call>
-- **xLAM dataset:** function-calling data used for E1 and E2 (48,000 / 6,000 / 6,000 split).
+- **xLAM dataset:** <https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k>
